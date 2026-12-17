@@ -34,7 +34,12 @@
    "sound": "Strain. The tag ticks on stone.",
    "subtext": "Audience assumes this is the monkey. It is Joe, transformed. The old peel is from the last loop.",
    "art": "assets/rough/hand-and-peel.jpg",
-   "art_status": "artist original with rough overlay"
+   "art_status": "artist original with rough overlay",
+   "references": [
+    "assets/original/reach.jpg",
+    "assets/original/key.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel."
   },
   {
    "id": "SH02",
@@ -73,7 +78,11 @@
    "sound": "Crunch, then a rising hum",
    "subtext": "The banana makes a mind like Joe's.",
    "art": "assets/rough/eat.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/monkey-stand.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot inside a laboratory cage. A small monkey with hatched fur, round ears marked with an X, a stitched grin and an X patch on its chest stands upright holding a bright yellow banana, shuddering as its pupils sharpen with sudden intelligence."
   },
   {
    "id": "SH05",
@@ -99,7 +108,12 @@
    "sound": "Creeeak... ting!",
    "subtext": "Only a monkey's arm fits.",
    "art": "assets/rough/hand-and-peel.jpg",
-   "art_status": "artist original with rough overlay"
+   "art_status": "artist original with rough overlay",
+   "references": [
+    "assets/original/reach.jpg",
+    "assets/original/key.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars, same setup as the opening. A hairy monkey arm reaches across a stone floor and closes its fingers around a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel."
   },
   {
    "id": "SH07",
@@ -164,7 +178,12 @@
    "sound": "Bang. Bang. Jingle.",
    "subtext": "The key is now in the coat.",
    "art": "assets/rough/corridor.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/joe.jpg",
+    "assets/original/gone.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. One-point perspective down a laboratory corridor, iron cage doors swinging open. A young inventor with tall jagged hatched hair, a forehead curl, large ringed eyes, angular ears marked with an X and a long white lab coat bends down to pocket a skeleton key with a tag."
   },
   {
    "id": "SH12",
@@ -177,7 +196,11 @@
    "sound": "Coat hook creaks",
    "subtext": "Joe forgets again.",
    "art": "assets/rough/coat-hook.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/joe.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot of an open wooden laboratory doorway. A long white lab coat hangs on a wall hook, a paper key tag and a pair of round spectacles peeking out of its pocket, while the young inventor with tall jagged hatched hair and X-marked angular ears, now in a striped shirt, walks away through the door."
   },
   {
    "id": "SH13",
@@ -190,7 +213,12 @@
    "sound": "Joe's whistle, note for note",
    "subtext": "It is studying him.",
    "art": "assets/rough/coat-on.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/monkey-stand.jpg",
+    "assets/original/joe.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot. A monkey with hatched fur, round X-marked ears and a stitched grin wears an oversized white lab coat buttoned neatly and a pair of round eyeglasses, patting the pocket and polishing a skeleton key with a tag."
   },
   {
    "id": "SH14",
@@ -203,7 +231,11 @@
    "sound": "Floorboard squeak",
    "subtext": "The room is the cage. Do not reveal this.",
    "art": "assets/rough/lure.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/joe.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Low angle tracking shot. A young inventor with tall jagged hatched hair, large ringed eyes and a striped shirt (no lab coat) walks cautiously into a dim, hatched-shadow room, following a bright yellow half-eaten banana on the floor. No cage bars visible."
   },
   {
    "id": "SH15",
@@ -216,7 +248,11 @@
    "sound": "A knot squeaks",
    "subtext": "Fair-play clue.",
    "art": "assets/rough/tie.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/monkey-stand.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from behind. A monkey with round X-marked ears and newly sprouted tall jagged hatched hair, wearing a long white lab coat, stands in a dim room carefully tying a string tag onto a small wrapped bundle held in front of its chest. The bundle is hidden by its body."
   },
   {
    "id": "SH16",
@@ -229,7 +265,12 @@
    "sound": "Soft victorious violin",
    "subtext": "Both lit alike: nobody can tell who is caged.",
    "art": "assets/rough/offer.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/monkey-head.jpg",
+    "assets/original/joe-head.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Tight two-shot, vertical iron bars dividing the center of the frame and running off the top and bottom. Plain cream paper background, no floor, walls or doors, both figures lit identically. On one side a sad monkey with tall jagged hatched hair, round eyeglasses and a white lab coat offers a small cloth bundle with a paper tag hanging out; on the other a young inventor with tall jagged hair and X-marked angular ears reaches through the bars to take it."
   },
   {
    "id": "SH17",
@@ -242,7 +283,11 @@
    "sound": "Violin stops",
    "subtext": "",
    "art": "assets/rough/unwrap.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/joe-head.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up. A young inventor with tall jagged hatched hair, large ringed eyes and angular X-marked ears looks shocked as he unwraps a cloth bundle containing a bright yellow half-eaten banana tied to a string tag reading MASTER KEY."
   },
   {
    "id": "SH18",
@@ -255,7 +300,13 @@
    "sound": "CLANG!",
    "subtext": "The twist.",
    "art": "assets/rough/pull-back.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/gone.jpg",
+    "assets/original/joe.jpg",
+    "assets/original/monkey-stand.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot of the laboratory. The young inventor in a striped shirt is locked inside an iron bar cage holding half a yellow banana, while outside the cage the monkey, in a white lab coat, round eyeglasses and tall jagged hatched hair, holds up the real skeleton key."
   },
   {
    "id": "SH19",
@@ -268,7 +319,12 @@
    "sound": "Clink. Footsteps fade.",
    "subtext": "Mirrors Joe's mistake, on purpose.",
    "art": "assets/rough/key-down.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/key.jpg",
+    "assets/original/monkey-stand.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a stone floor just outside iron cage bars. A furry monkey hand sets down a long skeleton key with a string tag reading MASTER KEY just out of reach, as the hem of a white lab coat strolls away."
   },
   {
    "id": "SH20",
@@ -281,7 +337,11 @@
    "sound": "Silence, one drip",
    "subtext": "Only a monkey's arm fits.",
    "art": "assets/rough/dilemma.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/joe.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from inside an iron bar cage. A young inventor with tall jagged hatched hair and X-marked angular ears looks down in realization at his short human arm, the skeleton key lying just out of reach outside the bars, a bright yellow half-eaten banana in his other hand."
   },
   {
    "id": "SH21",
@@ -294,7 +354,12 @@
    "sound": "Crunch, the same rising hum",
    "subtext": "Sound rhymes with shot 04.",
    "art": "assets/rough/bite.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/joe-head.jpg",
+    "assets/original/reach.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up inside a cage. A young inventor with tall jagged hatched hair and ringed eyes takes a bite of a bright yellow banana as coarse dark fur begins sprouting along his forearm."
   },
   {
    "id": "SH22",
@@ -307,7 +372,12 @@
    "sound": "Joe's whistle and a monkey's chirp, fading",
    "subtext": "The change is complete for one, and only starting for the other.",
    "art": "assets/rough/walk-away.jpg",
-   "art_status": "rough board built from the artist's linework"
+   "art_status": "rough board built from the artist's linework",
+   "references": [
+    "assets/original/joe.jpg",
+    "assets/original/monkey-stand.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot down a laboratory corridor, one-point perspective. A figure that is half young inventor, half monkey walks away from the camera toward the vanishing point, seen from behind, glancing back over one shoulder: long white lab coat, round eyeglasses, tall jagged hatched hair, one angular ear and one round ear each marked with an X, one small round shoe and one bare monkey paw, curled tail, mismatched footprints behind."
   },
   {
    "id": "SH23",
@@ -320,7 +390,13 @@
    "sound": "Strain. The tag ticks on stone.",
    "subtext": "The hand is Joe's. Cut to shot 01 with no visible seam.",
    "art": "assets/rough/hand-and-peel.jpg",
-   "art_status": "artist original with rough overlay"
+   "art_status": "artist original with rough overlay",
+   "references": [
+    "assets/original/reach.jpg",
+    "assets/original/key.jpg"
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel."
   }
- ]
+ ],
+ "style_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3"
 }

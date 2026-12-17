@@ -7,6 +7,16 @@ Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for s
 `[global style] + [framing] + [character description from storyboard.json] + [action] + [camera]`
 Pass the matching image from `assets/original/` as a character or style reference for every shot.
 
+## Keyframe prompts
+Each shot that lacks finished art has an `image_prompt` and `references` in `data/storyboard.json` (also shown in `STORYBOARD.md` and on the storyboard page).
+
+1. Attach the reference images with the prompt. Use the shot's rough board in `assets/rough/` as a composition guide.
+2. Save the result as `assets/keyframes/SHxx.png` (or `.jpg`), then run `python3 scripts/build.py`. The page and animatic pick it up.
+3. Render SH01 once. SH23 reuses the same file, so the loop matches exactly.
+4. Check the lettering on the MASTER KEY tag; image models often garble text.
+
+Shots without a prompt (SH02, 03, 05, 07 to 10) use the artist's drawing as the keyframe.
+
 ## Pipelines
 - **Animatic:** `index.html` already plays the boards on their timings.
 - **2D animation:** clean up the rough boards first, then keyframe per shot. 24 fps, animate on twos.

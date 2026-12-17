@@ -5,6 +5,11 @@ import json, html, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 D = json.loads((R/"data/storyboard.json").read_text())
 S = D["shots"]; e = html.escape
+for s in S:
+    key = "SH01" if s["id"] == S[-1]["id"] else s["id"]   # the loop frame is the opening frame
+    for ext in ("png", "jpg"):
+        if (R/f"assets/keyframes/{key}.{ext}").exists():
+            s["art"], s["art_status"] = f"assets/keyframes/{key}.{ext}", "rendered keyframe"
 tc = lambda s: f"{s//60}:{s%60:02}"
 
 md = [f"# Storyboard: {D['title']}", "", f"{len(S)} shots, {tc(D['format']['total_s'])}, loops.", ""]
@@ -15,6 +20,8 @@ for s in S:
            f"- **Action:** {s['action']}", f"- **Sound:** {s['sound']}"]
     if s["subtext"]: md.append(f"- **Subtext:** {s['subtext']}")
     md += [f"- **Art:** {s['art_status']}", ""]
+    if "image_prompt" in s:
+        md += [f"**Keyframe prompt** (references: {', '.join(s['references'])})", "", "```text", s["image_prompt"], "```", ""]
 (R/"STORYBOARD.md").write_text("\n".join(md))
 
 parts = ["AGENTS.md", "story/story.md", "story/characters.md", "story/rendering.md", "STORYBOARD.md"]
@@ -27,7 +34,10 @@ full = f"Image and asset paths in this file (assets/..., ../assets/...) are rela
 cards = "".join(
     f'<figure id="{s["id"]}"><img src="{s["art"]}" alt="{e(s["action"])}" loading="lazy">'
     f'<figcaption><b>{s["id"]} · {tc(s["start_s"])} · {s["duration_s"]}s · {e(s["framing"])}</b>'
-    f'<p>{e(s["action"])}</p><i>{e(s["sound"])}</i></figcaption></figure>' for s in S)
+    f'<p>{e(s["action"])}</p><i>{e(s["sound"])}</i>'
+    + (f'<details><summary>Keyframe prompt</summary><p>{e(s["image_prompt"])}</p><p>References: '
+       + ", ".join(f'<a href="{r}">{r.split("/")[-1]}</a>' for r in s["references"]) + '</p></details>' if "image_prompt" in s else "")
+    + '</figcaption></figure>' for s in S)
 play = json.dumps([[s["art"], s["duration_s"], s["action"]] for s in S])
 (R/"index.html").write_text(f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
