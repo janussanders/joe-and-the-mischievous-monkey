@@ -4,14 +4,14 @@
 
 ## SH01 · 0:00 · 5s · Cold open
 
-![SH01](assets/rough/hand-and-peel.jpg)
+![SH01](assets/keyframes/SH01.png)
 
 - **Framing:** Extreme close-up through bars
 - **Camera:** Locked
 - **Action:** A hairy hand strains for the tagged MASTER KEY. An old, blackened banana peel lies on the floor.
 - **Sound:** Strain. The tag ticks on stone.
 - **Subtext:** Audience assumes this is the monkey. It is Joe, transformed. The old peel is from the last loop.
-- **Art:** artist original with rough overlay
+- **Art:** rendered keyframe
 
 **Keyframe prompt** (references: assets/original/reach.jpg, assets/original/key.jpg)
 
@@ -60,14 +60,14 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 ## SH04 · 0:16 · 8s · The banana
 
-![SH04](assets/rough/eat.jpg)
+![SH04](assets/keyframes/SH04.png)
 
 - **Framing:** Medium
 - **Camera:** Locked, slight shake on the change
 - **Action:** The monkey eats the banana. A shudder. Its pupils sharpen and it stands upright.
 - **Sound:** Crunch, then a rising hum
 - **Subtext:** The banana makes a mind like Joe's.
-- **Art:** rough board built from the artist's linework
+- **Art:** rendered keyframe
 
 **Keyframe prompt** (references: assets/original/monkey-stand.jpg)
 
@@ -439,14 +439,14 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 ## SH22 · 2:09 · 8s · Evolution
 
-![SH22](assets/rough/walk-away.jpg)
+![SH22](assets/keyframes/SH22.png)
 
 - **Framing:** Wide, down the hall
 - **Camera:** Locked; the figure recedes to the vanishing point
 - **Action:** Half Joe, half monkey walks away down the hall: lab coat, glasses, spiky hair, one of Joe's angular ears, one shoe, one paw, and a curled tail. It glances back over its shoulder.
 - **Sound:** Joe's whistle and a monkey's chirp, fading
 - **Subtext:** The change is complete for one, and only starting for the other.
-- **Art:** rough board built from the artist's linework
+- **Art:** rendered keyframe
 
 **Keyframe prompt** (references: assets/original/joe.jpg, assets/original/monkey-stand.jpg)
 
@@ -462,14 +462,14 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 ## SH23 · 2:17 · 5s · Loop
 
-![SH23](assets/rough/hand-and-peel.jpg)
+![SH23](assets/keyframes/SH01.png)
 
 - **Framing:** Extreme close-up through bars
 - **Camera:** Identical to shot 01
 - **Action:** The hairy hand strains for the key. The old peel lies beside it.
 - **Sound:** Strain. The tag ticks on stone.
 - **Subtext:** The hand is Joe's. Cut to shot 01 with no visible seam.
-- **Art:** artist original with rough overlay
+- **Art:** rendered keyframe
 
 **Keyframe prompt** (references: assets/original/reach.jpg, assets/original/key.jpg)
 

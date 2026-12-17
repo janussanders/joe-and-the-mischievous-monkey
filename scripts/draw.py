@@ -225,15 +225,23 @@ def grid():
     g += "".join(f'<path d="M{x},0 L{x+4},600" stroke="#b9bba6" stroke-width="1.5"/>' for x in range(20,800,38))
     return g + "".join(f'<path d="M0,{y} L800,{y+3}" stroke="#b9bba6" stroke-width="1.5"/>' for y in range(24,600,38))
 
-NAMES = "hand-and-peel eat corridor coat-hook coat-on lure tie offer unwrap pull-back key-down dilemma bite walk-away".split()
-with tempfile.TemporaryDirectory() as tmp:
-    tmp = pathlib.Path(tmp)
-    for n in NAMES:
-        rnd.seed(n)
-        svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">{grid()}{scene(n)}</svg>'
+def render(svg, out, scale):
+    """rasterize an 800x600 SVG to a JPG or PNG with headless Chrome"""
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp)
         (tmp/"p.html").write_text(f'<body style="margin:0">{svg}')
         subprocess.run([CHROME,"--headless","--disable-gpu",f"--user-data-dir={tmp}/profile","--hide-scrollbars",
-            "--force-device-scale-factor=1.5","--window-size=800,600",f"--screenshot={tmp}/p.png",(tmp/"p.html").as_uri()],
+            f"--force-device-scale-factor={scale}","--window-size=800,600",f"--screenshot={tmp}/p.png",(tmp/"p.html").as_uri()],
             check=True,capture_output=True,timeout=60)
-        subprocess.run(["sips","-s","format","jpeg","-s","formatOptions","80",f"{tmp}/p.png","--out",str(R/f"assets/rough/{n}.jpg")],check=True,capture_output=True)
+        fmt = ["png"] if str(out).endswith(".png") else ["jpeg","-s","formatOptions","80"]
+        subprocess.run(["sips","-s","format",*fmt,f"{tmp}/p.png","--out",str(out)],check=True,capture_output=True)
+
+def page(body):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">{grid()}{body}</svg>'
+
+NAMES = "hand-and-peel eat corridor coat-hook coat-on lure tie offer unwrap pull-back key-down dilemma bite walk-away".split()
+if __name__ == "__main__":
+    for n in NAMES:
+        rnd.seed(n)
+        render(page(scene(n)), R/f"assets/rough/{n}.jpg", 1.5)
         print(n)
