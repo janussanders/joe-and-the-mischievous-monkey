@@ -22,6 +22,7 @@ for s in S:
     md += [f"- **Art:** {s['art_status']}", ""]
     if "image_prompt" in s:
         md += [f"**Keyframe prompt** (references: {', '.join(s['references'])})", "", "```text", s["image_prompt"], "```", ""]
+    md += [f"**Motion prompt** (keyframe is the {s['keyframe_role']} frame, cut to {s['duration_s']}s)", "", "```text", s["motion_prompt"], "```", ""]
 (R/"STORYBOARD.md").write_text("\n".join(md))
 
 parts = ["AGENTS.md", "story/story.md", "story/characters.md", "story/rendering.md", "STORYBOARD.md"]
@@ -37,6 +38,7 @@ cards = "".join(
     f'<p>{e(s["action"])}</p><i>{e(s["sound"])}</i>'
     + (f'<details><summary>Keyframe prompt</summary><p>{e(s["image_prompt"])}</p><p>References: '
        + ", ".join(f'<a href="{r}">{r.split("/")[-1]}</a>' for r in s["references"]) + '</p></details>' if "image_prompt" in s else "")
+    + f'<details><summary>Motion prompt</summary><p>Keyframe is the {s["keyframe_role"]} frame. Cut to {s["duration_s"]}s.</p><p>{e(s["motion_prompt"])}</p></details>'
     + '</figcaption></figure>' for s in S)
 play = json.dumps([[s["art"], s["duration_s"], s["action"]] for s in S])
 (R/"index.html").write_text(f"""<!DOCTYPE html>

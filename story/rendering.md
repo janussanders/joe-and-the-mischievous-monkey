@@ -17,6 +17,16 @@ Each shot that lacks finished art has an `image_prompt` and `references` in `dat
 
 Shots without a prompt (SH02, 03, 05, 07 to 10) use the artist's drawing as the keyframe.
 
+## Motion prompts (image to video)
+Every shot has a `motion_prompt` and a `keyframe_role` in `data/storyboard.json`.
+
+- **start:** give the keyframe as the first frame. **end:** give it as the last frame (SH18 pull-back, SH23 loop).
+- SH23 ends on the SH01 keyframe and SH01 starts on it, so the loop has no seam.
+- Video tools often offer only set clip lengths. Generate at least `duration_s`, then trim.
+- Before animating the artist's drawings (SH02, 03, 05, 07 to 10), make a clean copy without handwritten captions, initials or tape.
+- Add sound in the edit from the `sound` field; do not ask the video model for it.
+- If the linework melts or shifts, shorten the clip and reduce the motion.
+
 ## Pipelines
 - **Animatic:** `index.html` already plays the boards on their timings.
 - **2D animation:** clean up the rough boards first, then keyframe per shot. 24 fps, animate on twos.

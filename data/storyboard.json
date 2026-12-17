@@ -39,7 +39,9 @@
     "assets/original/reach.jpg",
     "assets/original/key.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The hairy arm strains forward through the bars, fingers trembling, stopping just short of the key. The tag swings once. The old peel does not move."
   },
   {
    "id": "SH02",
@@ -52,7 +54,9 @@
    "sound": "Cheerful whistling",
    "subtext": "Joe's X-marked ears match the monkey's.",
    "art": "assets/original/joe.jpg",
-   "art_status": "artist original"
+   "art_status": "artist original",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow push in. Joe polishes a long key on his lab coat, rocks on his heels, looks pleased, whistles. A banana rests on a bench beside him."
   },
   {
    "id": "SH03",
@@ -65,7 +69,9 @@
    "sound": "Clink. Footsteps fade.",
    "subtext": "",
    "art": "assets/original/key.jpg",
-   "art_status": "artist original"
+   "art_status": "artist original",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, high angle. The key settles on the floor and the tag flutters to rest. Joe's shadow slides out of frame."
   },
   {
    "id": "SH04",
@@ -82,7 +88,9 @@
    "references": [
     "assets/original/monkey-stand.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot inside a laboratory cage. A small monkey with hatched fur, round ears marked with an X, a stitched grin and an X patch on its chest stands upright holding a bright yellow banana, shuddering as its pupils sharpen with sudden intelligence."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot inside a laboratory cage. A small monkey with hatched fur, round ears marked with an X, a stitched grin and an X patch on its chest stands upright holding a bright yellow banana, shuddering as its pupils sharpen with sudden intelligence.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The monkey bites the banana, freezes, shudders from tail to hair tuft, then slowly straightens upright. Its pupils shrink and sharpen. A slight frame shake at the change."
   },
   {
    "id": "SH05",
@@ -95,7 +103,9 @@
    "sound": "Music stops",
    "subtext": "First proof it can read.",
    "art": "assets/original/monkey-head.jpg",
-   "art_status": "artist original"
+   "art_status": "artist original",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow push in. The monkey's eyes move left to right as if reading. Its stitched lips silently shape two words. One slow blink."
   },
   {
    "id": "SH06",
@@ -113,7 +123,9 @@
     "assets/original/reach.jpg",
     "assets/original/key.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars, same setup as the opening. A hairy monkey arm reaches across a stone floor and closes its fingers around a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars, same setup as the opening. A hairy monkey arm reaches across a stone floor and closes its fingers around a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The long arm slides further between the bars, fingers close around the key and drag it back out of frame. The tag trails behind."
   },
   {
    "id": "SH07",
@@ -126,7 +138,9 @@
    "sound": "Ta-da!",
    "subtext": "",
    "art": "assets/original/monkey-stand.jpg",
-   "art_status": "artist original"
+   "art_status": "artist original",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Low angle, camera locked. The monkey takes a deep theatrical bow, tail uncurling, then pops upright grinning."
   },
   {
    "id": "SH08",
@@ -139,7 +153,9 @@
    "sound": "Whoosh, crash",
    "subtext": "",
    "art": "assets/original/monkey-leap.jpg",
-   "art_status": "artist original"
+   "art_status": "artist original",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Fast whip pan following the monkey as it swings across the lab. Ink speed lines, papers and glassware scattering behind it."
   },
   {
    "id": "SH09",
@@ -152,7 +168,9 @@
    "sound": "GONE!",
    "subtext": "",
    "art": "assets/original/gone.jpg",
-   "art_status": "artist original"
+   "art_status": "artist original",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, wide. The empty cage door swings slowly, creaks, and stops. Nothing else moves."
   },
   {
    "id": "SH10",
@@ -165,7 +183,9 @@
    "sound": "Gulp",
    "subtext": "",
    "art": "assets/original/joe-head.jpg",
-   "art_status": "artist original"
+   "art_status": "artist original",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Quick snap zoom into Joe's eyes. They move from one side to the other, then widen. One swallow."
   },
   {
    "id": "SH11",
@@ -183,7 +203,9 @@
     "assets/original/joe.jpg",
     "assets/original/gone.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. One-point perspective down a laboratory corridor, iron cage doors swinging open. A young inventor with tall jagged hatched hair, a forehead curl, large ringed eyes, angular ears marked with an X and a long white lab coat bends down to pocket a skeleton key with a tag."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. One-point perspective down a laboratory corridor, iron cage doors swinging open. A young inventor with tall jagged hatched hair, a forehead curl, large ringed eyes, angular ears marked with an X and a long white lab coat bends down to pocket a skeleton key with a tag.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow dolly forward down the corridor. Cage doors bang open one after another toward the camera. Joe stoops, picks up the key and slips it into his coat pocket."
   },
   {
    "id": "SH12",
@@ -200,7 +222,9 @@
    "references": [
     "assets/original/joe.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot of an open wooden laboratory doorway. A long white lab coat hangs on a wall hook, a paper key tag and a pair of round spectacles peeking out of its pocket, while the young inventor with tall jagged hatched hair and X-marked angular ears, now in a striped shirt, walks away through the door."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot of an open wooden laboratory doorway. A long white lab coat hangs on a wall hook, a paper key tag and a pair of round spectacles peeking out of its pocket, while the young inventor with tall jagged hatched hair and X-marked angular ears, now in a striped shirt, walks away through the door.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The coat sways on its hook, the tag peeking from the pocket. Joe rolls up his sleeves and walks away through the door, growing smaller."
   },
   {
    "id": "SH13",
@@ -218,7 +242,9 @@
     "assets/original/monkey-stand.jpg",
     "assets/original/joe.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot. A monkey with hatched fur, round X-marked ears and a stitched grin wears an oversized white lab coat buttoned neatly and a pair of round eyeglasses, patting the pocket and polishing a skeleton key with a tag."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot. A monkey with hatched fur, round X-marked ears and a stitched grin wears an oversized white lab coat buttoned neatly and a pair of round eyeglasses, patting the pocket and polishing a skeleton key with a tag.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow quarter orbit. The monkey buttons the coat from top to bottom, pats the pocket, pushes up its glasses, then polishes the key with exactly Joe's rocking motion from SH02."
   },
   {
    "id": "SH14",
@@ -235,7 +261,9 @@
    "references": [
     "assets/original/joe.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Low angle tracking shot. A young inventor with tall jagged hatched hair, large ringed eyes and a striped shirt (no lab coat) walks cautiously into a dim, hatched-shadow room, following a bright yellow half-eaten banana on the floor. No cage bars visible."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Low angle tracking shot. A young inventor with tall jagged hatched hair, large ringed eyes and a striped shirt (no lab coat) walks cautiously into a dim, hatched-shadow room, following a bright yellow half-eaten banana on the floor. No cage bars visible.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Low tracking shot moving with Joe. He creeps forward toward the half banana, floorboards flexing. He never looks back. Do not reveal bars or a door frame."
   },
   {
    "id": "SH15",
@@ -252,7 +280,9 @@
    "references": [
     "assets/original/monkey-stand.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from behind. A monkey with round X-marked ears and newly sprouted tall jagged hatched hair, wearing a long white lab coat, stands in a dim room carefully tying a string tag onto a small wrapped bundle held in front of its chest. The bundle is hidden by its body."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from behind. A monkey with round X-marked ears and newly sprouted tall jagged hatched hair, wearing a long white lab coat, stands in a dim room carefully tying a string tag onto a small wrapped bundle held in front of its chest. The bundle is hidden by its body.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, seen from behind. The monkey's elbows work as it ties a knot. A few more spikes of hair pop up between its ears. What it is tying stays hidden."
   },
   {
    "id": "SH16",
@@ -270,7 +300,9 @@
     "assets/original/monkey-head.jpg",
     "assets/original/joe-head.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Tight two-shot, vertical iron bars dividing the center of the frame and running off the top and bottom. Plain cream paper background, no floor, walls or doors, both figures lit identically. On one side a sad monkey with tall jagged hatched hair, round eyeglasses and a white lab coat offers a small cloth bundle with a paper tag hanging out; on the other a young inventor with tall jagged hair and X-marked angular ears reaches through the bars to take it."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Tight two-shot, vertical iron bars dividing the center of the frame and running off the top and bottom. Plain cream paper background, no floor, walls or doors, both figures lit identically. On one side a sad monkey with tall jagged hatched hair, round eyeglasses and a white lab coat offers a small cloth bundle with a paper tag hanging out; on the other a young inventor with tall jagged hair and X-marked angular ears reaches through the bars to take it.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera completely locked. The monkey droops and slowly offers the bundle. Joe reaches between the bars and takes it, smiling. Do not move the camera or reveal any floor, wall or door."
   },
   {
    "id": "SH17",
@@ -287,7 +319,9 @@
    "references": [
     "assets/original/joe-head.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up. A young inventor with tall jagged hatched hair, large ringed eyes and angular X-marked ears looks shocked as he unwraps a cloth bundle containing a bright yellow half-eaten banana tied to a string tag reading MASTER KEY."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up. A young inventor with tall jagged hatched hair, large ringed eyes and angular X-marked ears looks shocked as he unwraps a cloth bundle containing a bright yellow half-eaten banana tied to a string tag reading MASTER KEY.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, close-up. Joe unfolds the cloth with eager fingers, stops, and his smile drops. The tag swings off the half banana."
   },
   {
    "id": "SH18",
@@ -306,7 +340,9 @@
     "assets/original/joe.jpg",
     "assets/original/monkey-stand.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot of the laboratory. The young inventor in a striped shirt is locked inside an iron bar cage holding half a yellow banana, while outside the cage the monkey, in a white lab coat, round eyeglasses and tall jagged hatched hair, holds up the real skeleton key."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot of the laboratory. The young inventor in a striped shirt is locked inside an iron bar cage holding half a yellow banana, while outside the cage the monkey, in a white lab coat, round eyeglasses and tall jagged hatched hair, holds up the real skeleton key.",
+   "keyframe_role": "end",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Fast pull back from a tight view of Joe's face to this wide frame, revealing that he is the one inside the cage. The door slams shut and the bars rattle."
   },
   {
    "id": "SH19",
@@ -324,7 +360,9 @@
     "assets/original/key.jpg",
     "assets/original/monkey-stand.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a stone floor just outside iron cage bars. A furry monkey hand sets down a long skeleton key with a string tag reading MASTER KEY just out of reach, as the hem of a white lab coat strolls away."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a stone floor just outside iron cage bars. A furry monkey hand sets down a long skeleton key with a string tag reading MASTER KEY just out of reach, as the hem of a white lab coat strolls away.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, high angle. The monkey's hand finishes tying the tag, places the key down with care, nudges it one inch further away, and withdraws. The coat hem walks off."
   },
   {
    "id": "SH20",
@@ -341,7 +379,9 @@
    "references": [
     "assets/original/joe.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from inside an iron bar cage. A young inventor with tall jagged hatched hair and X-marked angular ears looks down in realization at his short human arm, the skeleton key lying just out of reach outside the bars, a bright yellow half-eaten banana in his other hand."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from inside an iron bar cage. A young inventor with tall jagged hatched hair and X-marked angular ears looks down in realization at his short human arm, the skeleton key lying just out of reach outside the bars, a bright yellow half-eaten banana in his other hand.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow push in. Joe looks at the key, then at his own arm, then at the banana. A long pause between each look. One drip falls."
   },
   {
    "id": "SH21",
@@ -359,7 +399,9 @@
     "assets/original/joe-head.jpg",
     "assets/original/reach.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up inside a cage. A young inventor with tall jagged hatched hair and ringed eyes takes a bite of a bright yellow banana as coarse dark fur begins sprouting along his forearm."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up inside a cage. A young inventor with tall jagged hatched hair and ringed eyes takes a bite of a bright yellow banana as coarse dark fur begins sprouting along his forearm.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, close-up. Joe bites and chews. Dark hatched fur spreads up his forearm stroke by stroke and the arm lengthens slightly."
   },
   {
    "id": "SH22",
@@ -377,7 +419,9 @@
     "assets/original/joe.jpg",
     "assets/original/monkey-stand.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot down a laboratory corridor, one-point perspective. A figure that is half young inventor, half monkey walks away from the camera toward the vanishing point, seen from behind, glancing back over one shoulder: long white lab coat, round eyeglasses, tall jagged hatched hair, one angular ear and one round ear each marked with an X, one small round shoe and one bare monkey paw, curled tail, mismatched footprints behind."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot down a laboratory corridor, one-point perspective. A figure that is half young inventor, half monkey walks away from the camera toward the vanishing point, seen from behind, glancing back over one shoulder: long white lab coat, round eyeglasses, tall jagged hatched hair, one angular ear and one round ear each marked with an X, one small round shoe and one bare monkey paw, curled tail, mismatched footprints behind.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The figure walks away with an uneven gait, one shoe and one paw, shrinking toward the vanishing point, tail swaying. It glances back once over its shoulder. Footprints appear behind it."
   },
   {
    "id": "SH23",
@@ -395,8 +439,11 @@
     "assets/original/reach.jpg",
     "assets/original/key.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel."
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
+   "keyframe_role": "end",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. Joe's newly hairy arm enters between the bars and reaches toward the key, settling exactly into the pose of this frame and holding for the last few frames."
   }
  ],
- "style_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3"
+ "style_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3",
+ "motion_style_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text"
 }
