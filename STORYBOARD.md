@@ -1,0 +1,239 @@
+# Storyboard: Joe and the Mischievous Monkey
+
+22 shots, 2:14, loops.
+
+## SH01 · 0:00 · 5s · Cold open
+
+![SH01](assets/rough/hand-and-peel.svg)
+
+- **Framing:** Extreme close-up through bars
+- **Camera:** Locked
+- **Action:** A hairy hand strains for the tagged MASTER KEY. An old, blackened banana peel lies on the floor.
+- **Sound:** Strain. The tag ticks on stone.
+- **Subtext:** Audience assumes this is the monkey. It is Joe, transformed. The old peel is from the last loop.
+- **Art:** artist original with rough overlay
+
+## SH02 · 0:05 · 6s · Setup
+
+![SH02](assets/original/joe.jpg)
+
+- **Framing:** Full shot
+- **Camera:** Slow push in
+- **Action:** Meet Joe: inventor, lab coat, very pleased. He polishes the MASTER KEY. On his bench, his experiment: a banana.
+- **Sound:** Cheerful whistling
+- **Subtext:** Joe's X-marked ears match the monkey's.
+- **Art:** artist original
+
+## SH03 · 0:11 · 5s · Setup
+
+![SH03](assets/original/key.jpg)
+
+- **Framing:** Insert, high angle
+- **Camera:** Locked
+- **Action:** Joe sets the key down, forgetting it, and leaves the banana behind.
+- **Sound:** Clink. Footsteps fade.
+- **Art:** artist original
+
+## SH04 · 0:16 · 8s · The banana
+
+![SH04](assets/rough/eat.svg)
+
+- **Framing:** Medium
+- **Camera:** Locked, slight shake on the change
+- **Action:** The monkey eats the banana. A shudder. Its pupils sharpen and it stands upright.
+- **Sound:** Crunch, then a rising hum
+- **Subtext:** The banana makes a mind like Joe's.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH05 · 0:24 · 4s · The banana
+
+![SH05](assets/original/monkey-head.jpg)
+
+- **Framing:** Close-up
+- **Camera:** Slow push in
+- **Action:** It reads the tag. Its lips shape the words.
+- **Sound:** Music stops
+- **Subtext:** First proof it can read.
+- **Art:** artist original
+
+## SH06 · 0:28 · 7s · Escape
+
+![SH06](assets/rough/hand-and-peel.svg)
+
+- **Framing:** Extreme close-up through bars
+- **Camera:** Same setup as shot 01
+- **Action:** The long arm slides between the bars and takes the key.
+- **Sound:** Creeeak... ting!
+- **Subtext:** Only a monkey's arm fits.
+- **Art:** artist original with rough overlay
+
+## SH07 · 0:35 · 6s · Escape
+
+![SH07](assets/original/monkey-stand.jpg)
+
+- **Framing:** Full shot
+- **Camera:** Low angle
+- **Action:** Free. It takes a bow.
+- **Sound:** Ta-da!
+- **Art:** artist original
+
+## SH08 · 0:41 · 7s · Escape
+
+![SH08](assets/original/monkey-leap.jpg)
+
+- **Framing:** Action
+- **Camera:** Whip pan
+- **Action:** It swings across the lab, wrecking everything.
+- **Sound:** Whoosh, crash
+- **Art:** artist original
+
+## SH09 · 0:48 · 6s · Discovery
+
+![SH09](assets/original/gone.jpg)
+
+- **Framing:** Wide
+- **Camera:** Locked
+- **Action:** Joe returns. Empty cage.
+- **Sound:** GONE!
+- **Art:** artist original
+
+## SH10 · 0:54 · 5s · Discovery
+
+![SH10](assets/original/joe-head.jpg)
+
+- **Framing:** Extreme close-up
+- **Camera:** Snap zoom
+- **Action:** His eyes go from the cage to where the key was.
+- **Sound:** Gulp
+- **Art:** artist original
+
+## SH11 · 0:59 · 7s · Discovery
+
+![SH11](assets/rough/corridor.svg)
+
+- **Framing:** One-point perspective
+- **Camera:** Dolly forward
+- **Action:** Cage doors swing open. Joe finds the dropped key and pockets it in his coat.
+- **Sound:** Bang. Bang. Jingle.
+- **Subtext:** The key is now in the coat.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH12 · 1:06 · 6s · Coat
+
+![SH12](assets/rough/coat-hook.svg)
+
+- **Framing:** Doorway
+- **Camera:** Locked
+- **Action:** Joe hangs up the coat and walks on through the door. The tag peeks from the pocket.
+- **Sound:** Coat hook creaks
+- **Subtext:** Joe forgets again.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH13 · 1:12 · 9s · Coat
+
+![SH13](assets/rough/coat-on.svg)
+
+- **Framing:** Medium
+- **Camera:** Slow orbit
+- **Action:** The monkey puts on the coat, buttons it correctly, pats the pocket and polishes the key exactly as Joe did.
+- **Sound:** Joe's whistle, note for note
+- **Subtext:** It is studying him.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH14 · 1:21 · 6s · Lure
+
+![SH14](assets/rough/lure.svg)
+
+- **Framing:** Low angle
+- **Camera:** Track with Joe
+- **Action:** A half-eaten banana. Joe follows it deeper into a dim room, key forgotten.
+- **Sound:** Floorboard squeak
+- **Subtext:** The room is the cage. Do not reveal this.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH15 · 1:27 · 5s · Trap
+
+![SH15](assets/rough/tie.svg)
+
+- **Framing:** From behind
+- **Camera:** Locked
+- **Action:** The monkey, in the coat, ties the tag onto something we cannot see.
+- **Sound:** A knot squeaks
+- **Subtext:** Fair-play clue.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH16 · 1:32 · 7s · Trap
+
+![SH16](assets/rough/offer.svg)
+
+- **Framing:** Tight two-shot, bars between
+- **Camera:** Locked; no floor, walls or door in frame
+- **Action:** The monkey sadly offers a bundle with the tag hanging out. It surrenders! Joe reaches through.
+- **Sound:** Soft victorious violin
+- **Subtext:** Both lit alike: nobody can tell who is caged.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH17 · 1:39 · 5s · Trap
+
+![SH17](assets/rough/unwrap.svg)
+
+- **Framing:** Close-up
+- **Camera:** Locked
+- **Action:** Joe unwraps his prize: half a banana, wearing the tag.
+- **Sound:** Violin stops
+- **Art:** rough placeholder, redraw in canon style
+
+## SH18 · 1:44 · 5s · Reveal
+
+![SH18](assets/rough/pull-back.svg)
+
+- **Framing:** Wide
+- **Camera:** Fast pull back
+- **Action:** Joe is inside the cage. The monkey has the real key.
+- **Sound:** CLANG!
+- **Subtext:** The twist.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH19 · 1:49 · 7s · Reveal
+
+![SH19](assets/rough/key-down.svg)
+
+- **Framing:** Insert, same angle as shot 03
+- **Camera:** Locked
+- **Action:** The monkey ties the tag back on, sets the key just out of Joe's reach and strolls off in the coat.
+- **Sound:** Clink. Footsteps fade.
+- **Subtext:** Mirrors Joe's mistake, on purpose.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH20 · 1:56 · 7s · Evolution
+
+![SH20](assets/rough/dilemma.svg)
+
+- **Framing:** Medium
+- **Camera:** Slow push in
+- **Action:** Joe's arm is too short and too thick. He looks at the key, his arm, the banana.
+- **Sound:** Silence, one drip
+- **Subtext:** Only a monkey's arm fits.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH21 · 2:03 · 6s · Evolution
+
+![SH21](assets/rough/bite.svg)
+
+- **Framing:** Close-up
+- **Camera:** Locked
+- **Action:** Joe eats the banana. Hair sprouts along his arm.
+- **Sound:** Crunch, the same rising hum
+- **Subtext:** Sound rhymes with shot 04.
+- **Art:** rough placeholder, redraw in canon style
+
+## SH22 · 2:09 · 5s · Loop
+
+![SH22](assets/rough/hand-and-peel.svg)
+
+- **Framing:** Extreme close-up through bars
+- **Camera:** Identical to shot 01
+- **Action:** The hairy hand strains for the key. The old peel lies beside it.
+- **Sound:** Strain. The tag ticks on stone.
+- **Subtext:** The hand is Joe's. Cut to shot 01 with no visible seam.
+- **Art:** artist original with rough overlay

@@ -1,0 +1,6 @@
+# Joe and the Mischievous Monkey
+> A looping wordless cartoon, specified for rendering by AI agents.
+
+- [Everything in one file](https://janussanders.github.io/joe-and-the-mischievous-monkey/llms-full.txt)
+- [Shot data](https://janussanders.github.io/joe-and-the-mischievous-monkey/data/storyboard.json)
+- [Storyboard page](https://janussanders.github.io/joe-and-the-mischievous-monkey/)
