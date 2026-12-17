@@ -20,6 +20,8 @@ for s in S:
 parts = ["AGENTS.md", "story/story.md", "story/characters.md", "story/rendering.md", "STORYBOARD.md"]
 full = "\n\n".join(f"<!-- file: {p} -->\n{(R/p).read_text()}" for p in parts)
 full += "\n\n<!-- file: data/storyboard.json -->\n```json\n" + (R/"data/storyboard.json").read_text() + "\n```\n"
+B = "https://janussanders.github.io/joe-and-the-mischievous-monkey/"
+full = f"Image and asset paths in this file (assets/..., ../assets/...) are relative to {B}. Fetch the images: they define the look.\n\n" + full
 (R/"llms-full.txt").write_text(full)
 
 cards = "".join(

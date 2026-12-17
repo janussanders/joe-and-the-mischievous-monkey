@@ -1,3 +1,5 @@
+Image and asset paths in this file (assets/..., ../assets/...) are relative to https://janussanders.github.io/joe-and-the-mischievous-monkey/. Fetch the images: they define the look.
+
 <!-- file: AGENTS.md -->
 # Instructions for AI agents
 
