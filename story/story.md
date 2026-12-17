@@ -3,7 +3,7 @@
 **Logline:** A forgetful inventor and his monkey keep trading places, one banana at a time.
 
 ## Synopsis
-A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the cage. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his.
+A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the cage. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his. Meanwhile the monkey, half Joe by now, walks away down the hall.
 
 ## The loop of evolution
 | State | Mind | Arm |

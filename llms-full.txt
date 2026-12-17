@@ -15,9 +15,9 @@ One-file version for a model context: `llms-full.txt`. It has all the text above
 
 ## Rules
 - Files in `assets/original/` are the artist's drawings. They define the look. Do not overwrite them.
-- Files in `assets/rough/` are machine-made placeholders for composition only. Do not copy their stick-figure style; redraw in the style of the originals. (`hand-and-peel.svg` is an original drawing with a placeholder peel added.)
+- Files in `assets/rough/` are machine-assembled rough boards: the artist's linework (`assets/cutouts/`) plus drawn additions. Use them for composition and continuity; the originals win on style. (`hand-and-peel.jpg` is an original drawing with a peel added.) Regenerate with `python3 scripts/draw.py` (macOS and Google Chrome).
 - No dialogue. Sound and picture carry the story.
-- SH22 must match SH01 exactly so the video loops.
+- SH23 must match SH01 exactly so the video loops.
 - Do not reveal that Joe is inside the cage before SH18.
 - After editing `data/storyboard.json`, run `python3 scripts/build.py`. Do not hand-edit `index.html`, `STORYBOARD.md` or `llms-full.txt`.
 
@@ -28,7 +28,7 @@ One-file version for a model context: `llms-full.txt`. It has all the text above
 **Logline:** A forgetful inventor and his monkey keep trading places, one banana at a time.
 
 ## Synopsis
-A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the cage. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his.
+A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the cage. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his. Meanwhile the monkey, half Joe by now, walks away down the hall.
 
 ## The loop of evolution
 | State | Mind | Arm |
@@ -62,6 +62,11 @@ Young inventor. Tall jagged hair filled with diagonal hatching, one curl on the 
 
 Hatched fur, round ears each marked with an X, stitched grin, X patch on the chest, curled tail, hair tuft, long arms. No name yet.
 
+### After the banana
+![Coat and glasses](../assets/rough/coat-on.jpg) ![Half Joe](../assets/rough/walk-away.jpg)
+
+The monkey changes in stages: glasses (SH13), spiky hair (SH15), then half Joe, half monkey (SH22).
+
 ## Props and place
 ![Key](../assets/original/key.jpg) ![Reach](../assets/original/reach.jpg) ![Lab](../assets/original/gone.jpg)
 
@@ -83,12 +88,12 @@ Pass the matching image from `assets/original/` as a character or style referenc
 
 ## Pipelines
 - **Animatic:** `index.html` already plays the boards on their timings.
-- **2D animation:** redraw placeholders first, then keyframe per shot. 24 fps, animate on twos.
-- **AI image-to-video:** make one clean keyframe per shot, check character consistency, then animate. For the loop, use the SH01 keyframe as the last frame of SH22.
+- **2D animation:** clean up the rough boards first, then keyframe per shot. 24 fps, animate on twos.
+- **AI image-to-video:** make one clean keyframe per shot, check character consistency, then animate. For the loop, use the SH01 keyframe as the last frame of SH23.
 - **Comic:** one panel per shot. Put the SH18 reveal after a page turn. Optional narration over SH16: "Finally. I've got him right where I want him."
 
 ## Checks before delivery
-- SH01 and SH22 match
+- SH01 and SH23 match
 - X ears on both characters
 - Nothing in SH14 to SH17 shows who is caged
 - Total length matches `storyboard.json`
@@ -97,11 +102,11 @@ Pass the matching image from `assets/original/` as a character or style referenc
 <!-- file: STORYBOARD.md -->
 # Storyboard: Joe and the Mischievous Monkey
 
-22 shots, 2:14, loops.
+23 shots, 2:22, loops.
 
 ## SH01 · 0:00 · 5s · Cold open
 
-![SH01](assets/rough/hand-and-peel.svg)
+![SH01](assets/rough/hand-and-peel.jpg)
 
 - **Framing:** Extreme close-up through bars
 - **Camera:** Locked
@@ -133,14 +138,14 @@ Pass the matching image from `assets/original/` as a character or style referenc
 
 ## SH04 · 0:16 · 8s · The banana
 
-![SH04](assets/rough/eat.svg)
+![SH04](assets/rough/eat.jpg)
 
 - **Framing:** Medium
 - **Camera:** Locked, slight shake on the change
 - **Action:** The monkey eats the banana. A shudder. Its pupils sharpen and it stands upright.
 - **Sound:** Crunch, then a rising hum
 - **Subtext:** The banana makes a mind like Joe's.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH05 · 0:24 · 4s · The banana
 
@@ -155,7 +160,7 @@ Pass the matching image from `assets/original/` as a character or style referenc
 
 ## SH06 · 0:28 · 7s · Escape
 
-![SH06](assets/rough/hand-and-peel.svg)
+![SH06](assets/rough/hand-and-peel.jpg)
 
 - **Framing:** Extreme close-up through bars
 - **Camera:** Same setup as shot 01
@@ -206,127 +211,138 @@ Pass the matching image from `assets/original/` as a character or style referenc
 
 ## SH11 · 0:59 · 7s · Discovery
 
-![SH11](assets/rough/corridor.svg)
+![SH11](assets/rough/corridor.jpg)
 
 - **Framing:** One-point perspective
 - **Camera:** Dolly forward
 - **Action:** Cage doors swing open. Joe finds the dropped key and pockets it in his coat.
 - **Sound:** Bang. Bang. Jingle.
 - **Subtext:** The key is now in the coat.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH12 · 1:06 · 6s · Coat
 
-![SH12](assets/rough/coat-hook.svg)
+![SH12](assets/rough/coat-hook.jpg)
 
 - **Framing:** Doorway
 - **Camera:** Locked
-- **Action:** Joe hangs up the coat and walks on through the door. The tag peeks from the pocket.
+- **Action:** Joe hangs up the coat, his spare glasses and the tagged key in its pocket, and walks on through the door.
 - **Sound:** Coat hook creaks
 - **Subtext:** Joe forgets again.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH13 · 1:12 · 9s · Coat
 
-![SH13](assets/rough/coat-on.svg)
+![SH13](assets/rough/coat-on.jpg)
 
 - **Framing:** Medium
 - **Camera:** Slow orbit
-- **Action:** The monkey puts on the coat, buttons it correctly, pats the pocket and polishes the key exactly as Joe did.
+- **Action:** The monkey puts on the coat, finds Joe's glasses and puts them on, then polishes the key exactly as Joe did. It is starting to look like him.
 - **Sound:** Joe's whistle, note for note
 - **Subtext:** It is studying him.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH14 · 1:21 · 6s · Lure
 
-![SH14](assets/rough/lure.svg)
+![SH14](assets/rough/lure.jpg)
 
 - **Framing:** Low angle
 - **Camera:** Track with Joe
 - **Action:** A half-eaten banana. Joe follows it deeper into a dim room, key forgotten.
 - **Sound:** Floorboard squeak
 - **Subtext:** The room is the cage. Do not reveal this.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH15 · 1:27 · 5s · Trap
 
-![SH15](assets/rough/tie.svg)
+![SH15](assets/rough/tie.jpg)
 
 - **Framing:** From behind
 - **Camera:** Locked
-- **Action:** The monkey, in the coat, ties the tag onto something we cannot see.
+- **Action:** Seen from behind: the monkey, in the coat, ties the tag onto something we cannot see. Spiky hair has sprouted between its ears.
 - **Sound:** A knot squeaks
 - **Subtext:** Fair-play clue.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH16 · 1:32 · 7s · Trap
 
-![SH16](assets/rough/offer.svg)
+![SH16](assets/rough/offer.jpg)
 
 - **Framing:** Tight two-shot, bars between
 - **Camera:** Locked; no floor, walls or door in frame
-- **Action:** The monkey sadly offers a bundle with the tag hanging out. It surrenders! Joe reaches through.
+- **Action:** The monkey, now in glasses and spiky hair, sadly offers a bundle with the tag hanging out. It surrenders! Joe reaches through.
 - **Sound:** Soft victorious violin
 - **Subtext:** Both lit alike: nobody can tell who is caged.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH17 · 1:39 · 5s · Trap
 
-![SH17](assets/rough/unwrap.svg)
+![SH17](assets/rough/unwrap.jpg)
 
 - **Framing:** Close-up
 - **Camera:** Locked
 - **Action:** Joe unwraps his prize: half a banana, wearing the tag.
 - **Sound:** Violin stops
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH18 · 1:44 · 5s · Reveal
 
-![SH18](assets/rough/pull-back.svg)
+![SH18](assets/rough/pull-back.jpg)
 
 - **Framing:** Wide
 - **Camera:** Fast pull back
 - **Action:** Joe is inside the cage. The monkey has the real key.
 - **Sound:** CLANG!
 - **Subtext:** The twist.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH19 · 1:49 · 7s · Reveal
 
-![SH19](assets/rough/key-down.svg)
+![SH19](assets/rough/key-down.jpg)
 
 - **Framing:** Insert, same angle as shot 03
 - **Camera:** Locked
 - **Action:** The monkey ties the tag back on, sets the key just out of Joe's reach and strolls off in the coat.
 - **Sound:** Clink. Footsteps fade.
 - **Subtext:** Mirrors Joe's mistake, on purpose.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH20 · 1:56 · 7s · Evolution
 
-![SH20](assets/rough/dilemma.svg)
+![SH20](assets/rough/dilemma.jpg)
 
 - **Framing:** Medium
 - **Camera:** Slow push in
 - **Action:** Joe's arm is too short and too thick. He looks at the key, his arm, the banana.
 - **Sound:** Silence, one drip
 - **Subtext:** Only a monkey's arm fits.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
 ## SH21 · 2:03 · 6s · Evolution
 
-![SH21](assets/rough/bite.svg)
+![SH21](assets/rough/bite.jpg)
 
 - **Framing:** Close-up
 - **Camera:** Locked
 - **Action:** Joe eats the banana. Hair sprouts along his arm.
 - **Sound:** Crunch, the same rising hum
 - **Subtext:** Sound rhymes with shot 04.
-- **Art:** rough placeholder, redraw in canon style
+- **Art:** rough board built from the artist's linework
 
-## SH22 · 2:09 · 5s · Loop
+## SH22 · 2:09 · 8s · Evolution
 
-![SH22](assets/rough/hand-and-peel.svg)
+![SH22](assets/rough/walk-away.jpg)
+
+- **Framing:** Wide, down the hall
+- **Camera:** Locked; the figure recedes to the vanishing point
+- **Action:** Half Joe, half monkey walks away down the hall: lab coat, glasses, spiky hair, one of Joe's angular ears, one shoe, one paw, and a curled tail. It glances back over its shoulder.
+- **Sound:** Joe's whistle and a monkey's chirp, fading
+- **Subtext:** The change is complete for one, and only starting for the other.
+- **Art:** rough board built from the artist's linework
+
+## SH23 · 2:17 · 5s · Loop
+
+![SH23](assets/rough/hand-and-peel.jpg)
 
 - **Framing:** Extreme close-up through bars
 - **Camera:** Identical to shot 01
@@ -342,23 +358,25 @@ Pass the matching image from `assets/original/` as a character or style referenc
  "title": "Joe and the Mischievous Monkey",
  "creator": "Janus Sanders",
  "format": {
-  "total_s": 134,
+  "total_s": 142,
   "aspect_ratio": "4:3",
   "fps": 24,
   "dialogue": "none",
   "loop": true,
-  "loop_rule": "SH22 is visually identical to SH01"
+  "loop_rule": "SH23 is visually identical to SH01"
  },
  "style": "Hand-drawn black ink with hatching on cream graph paper. Banana yellow is the only accent color.",
  "characters": {
   "joe": "Young inventor. Tall jagged hair filled with diagonal hatching, one curl on the forehead, large ringed eyes, angular ears each marked with an X, small mouth with a tick at one corner, long lab coat over a striped top, small round shoes.",
-  "monkey": "Hatched fur, round ears each marked with an X, stitched grin (xx), X patch on the chest, curled tail, hair tuft, long arms."
+  "monkey": "Hatched fur, round ears each marked with an X, stitched grin (xx), X patch on the chest, curled tail, hair tuft, long arms.",
+  "monkey_after_banana": "Gradually takes on Joe: round eyeglasses, spiky hatched hair, Joe's lab coat, then one angular ear and one shoe."
  },
  "props": {
   "master_key": "Long skeleton key with a string tag reading MASTER KEY",
   "banana": "Joe's experiment; gives whoever eats it the other's gift",
   "coat": "Joe's long lab coat",
-  "old_peel": "Blackened peel on the floor, left from the previous loop"
+  "old_peel": "Blackened peel on the floor, left from the previous loop",
+  "glasses": "Joe's spare round spectacles, kept in the coat pocket"
  },
  "shots": [
   {
@@ -371,7 +389,7 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "A hairy hand strains for the tagged MASTER KEY. An old, blackened banana peel lies on the floor.",
    "sound": "Strain. The tag ticks on stone.",
    "subtext": "Audience assumes this is the monkey. It is Joe, transformed. The old peel is from the last loop.",
-   "art": "assets/rough/hand-and-peel.svg",
+   "art": "assets/rough/hand-and-peel.jpg",
    "art_status": "artist original with rough overlay"
   },
   {
@@ -410,8 +428,8 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "The monkey eats the banana. A shudder. Its pupils sharpen and it stands upright.",
    "sound": "Crunch, then a rising hum",
    "subtext": "The banana makes a mind like Joe's.",
-   "art": "assets/rough/eat.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/eat.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH05",
@@ -436,7 +454,7 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "The long arm slides between the bars and takes the key.",
    "sound": "Creeeak... ting!",
    "subtext": "Only a monkey's arm fits.",
-   "art": "assets/rough/hand-and-peel.svg",
+   "art": "assets/rough/hand-and-peel.jpg",
    "art_status": "artist original with rough overlay"
   },
   {
@@ -501,8 +519,8 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "Cage doors swing open. Joe finds the dropped key and pockets it in his coat.",
    "sound": "Bang. Bang. Jingle.",
    "subtext": "The key is now in the coat.",
-   "art": "assets/rough/corridor.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/corridor.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH12",
@@ -511,11 +529,11 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "duration_s": 6,
    "framing": "Doorway",
    "camera": "Locked",
-   "action": "Joe hangs up the coat and walks on through the door. The tag peeks from the pocket.",
+   "action": "Joe hangs up the coat, his spare glasses and the tagged key in its pocket, and walks on through the door.",
    "sound": "Coat hook creaks",
    "subtext": "Joe forgets again.",
-   "art": "assets/rough/coat-hook.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/coat-hook.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH13",
@@ -524,11 +542,11 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "duration_s": 9,
    "framing": "Medium",
    "camera": "Slow orbit",
-   "action": "The monkey puts on the coat, buttons it correctly, pats the pocket and polishes the key exactly as Joe did.",
+   "action": "The monkey puts on the coat, finds Joe's glasses and puts them on, then polishes the key exactly as Joe did. It is starting to look like him.",
    "sound": "Joe's whistle, note for note",
    "subtext": "It is studying him.",
-   "art": "assets/rough/coat-on.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/coat-on.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH14",
@@ -540,8 +558,8 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "A half-eaten banana. Joe follows it deeper into a dim room, key forgotten.",
    "sound": "Floorboard squeak",
    "subtext": "The room is the cage. Do not reveal this.",
-   "art": "assets/rough/lure.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/lure.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH15",
@@ -550,11 +568,11 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "duration_s": 5,
    "framing": "From behind",
    "camera": "Locked",
-   "action": "The monkey, in the coat, ties the tag onto something we cannot see.",
+   "action": "Seen from behind: the monkey, in the coat, ties the tag onto something we cannot see. Spiky hair has sprouted between its ears.",
    "sound": "A knot squeaks",
    "subtext": "Fair-play clue.",
-   "art": "assets/rough/tie.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/tie.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH16",
@@ -563,11 +581,11 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "duration_s": 7,
    "framing": "Tight two-shot, bars between",
    "camera": "Locked; no floor, walls or door in frame",
-   "action": "The monkey sadly offers a bundle with the tag hanging out. It surrenders! Joe reaches through.",
+   "action": "The monkey, now in glasses and spiky hair, sadly offers a bundle with the tag hanging out. It surrenders! Joe reaches through.",
    "sound": "Soft victorious violin",
    "subtext": "Both lit alike: nobody can tell who is caged.",
-   "art": "assets/rough/offer.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/offer.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH17",
@@ -579,8 +597,8 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "Joe unwraps his prize: half a banana, wearing the tag.",
    "sound": "Violin stops",
    "subtext": "",
-   "art": "assets/rough/unwrap.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/unwrap.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH18",
@@ -592,8 +610,8 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "Joe is inside the cage. The monkey has the real key.",
    "sound": "CLANG!",
    "subtext": "The twist.",
-   "art": "assets/rough/pull-back.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/pull-back.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH19",
@@ -605,8 +623,8 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "The monkey ties the tag back on, sets the key just out of Joe's reach and strolls off in the coat.",
    "sound": "Clink. Footsteps fade.",
    "subtext": "Mirrors Joe's mistake, on purpose.",
-   "art": "assets/rough/key-down.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/key-down.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH20",
@@ -618,8 +636,8 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "Joe's arm is too short and too thick. He looks at the key, his arm, the banana.",
    "sound": "Silence, one drip",
    "subtext": "Only a monkey's arm fits.",
-   "art": "assets/rough/dilemma.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/dilemma.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH21",
@@ -631,20 +649,33 @@ Pass the matching image from `assets/original/` as a character or style referenc
    "action": "Joe eats the banana. Hair sprouts along his arm.",
    "sound": "Crunch, the same rising hum",
    "subtext": "Sound rhymes with shot 04.",
-   "art": "assets/rough/bite.svg",
-   "art_status": "rough placeholder, redraw in canon style"
+   "art": "assets/rough/bite.jpg",
+   "art_status": "rough board built from the artist's linework"
   },
   {
    "id": "SH22",
-   "act": "Loop",
+   "act": "Evolution",
    "start_s": 129,
+   "duration_s": 8,
+   "framing": "Wide, down the hall",
+   "camera": "Locked; the figure recedes to the vanishing point",
+   "action": "Half Joe, half monkey walks away down the hall: lab coat, glasses, spiky hair, one of Joe's angular ears, one shoe, one paw, and a curled tail. It glances back over its shoulder.",
+   "sound": "Joe's whistle and a monkey's chirp, fading",
+   "subtext": "The change is complete for one, and only starting for the other.",
+   "art": "assets/rough/walk-away.jpg",
+   "art_status": "rough board built from the artist's linework"
+  },
+  {
+   "id": "SH23",
+   "act": "Loop",
+   "start_s": 137,
    "duration_s": 5,
    "framing": "Extreme close-up through bars",
    "camera": "Identical to shot 01",
    "action": "The hairy hand strains for the key. The old peel lies beside it.",
    "sound": "Strain. The tag ticks on stone.",
    "subtext": "The hand is Joe's. Cut to shot 01 with no visible seam.",
-   "art": "assets/rough/hand-and-peel.svg",
+   "art": "assets/rough/hand-and-peel.jpg",
    "art_status": "artist original with rough overlay"
   }
  ]

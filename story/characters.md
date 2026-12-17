@@ -10,6 +10,11 @@ Young inventor. Tall jagged hair filled with diagonal hatching, one curl on the 
 
 Hatched fur, round ears each marked with an X, stitched grin, X patch on the chest, curled tail, hair tuft, long arms. No name yet.
 
+### After the banana
+![Coat and glasses](../assets/rough/coat-on.jpg) ![Half Joe](../assets/rough/walk-away.jpg)
+
+The monkey changes in stages: glasses (SH13), spiky hair (SH15), then half Joe, half monkey (SH22).
+
 ## Props and place
 ![Key](../assets/original/key.jpg) ![Reach](../assets/original/reach.jpg) ![Lab](../assets/original/gone.jpg)
 

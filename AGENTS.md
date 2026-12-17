@@ -12,8 +12,8 @@ One-file version for a model context: `llms-full.txt`. It has all the text above
 
 ## Rules
 - Files in `assets/original/` are the artist's drawings. They define the look. Do not overwrite them.
-- Files in `assets/rough/` are machine-made placeholders for composition only. Do not copy their stick-figure style; redraw in the style of the originals. (`hand-and-peel.svg` is an original drawing with a placeholder peel added.)
+- Files in `assets/rough/` are machine-assembled rough boards: the artist's linework (`assets/cutouts/`) plus drawn additions. Use them for composition and continuity; the originals win on style. (`hand-and-peel.jpg` is an original drawing with a peel added.) Regenerate with `python3 scripts/draw.py` (macOS and Google Chrome).
 - No dialogue. Sound and picture carry the story.
-- SH22 must match SH01 exactly so the video loops.
+- SH23 must match SH01 exactly so the video loops.
 - Do not reveal that Joe is inside the cage before SH18.
 - After editing `data/storyboard.json`, run `python3 scripts/build.py`. Do not hand-edit `index.html`, `STORYBOARD.md` or `llms-full.txt`.
