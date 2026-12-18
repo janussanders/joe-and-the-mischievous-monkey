@@ -2,6 +2,9 @@
 
 A looping, wordless cartoon about a key, a banana and who ends up inside the Puzzle Gazebo. Created and drawn by Janus Hughes.
 
+## A funny take on evolution
+This is a joke about the theory of evolution, told with no words. A monkey eats a glowing banana and gets smart enough to think like Joe, the inventor. Joe, tricked, eats the banana and slides the other way: fuzzy, long-armed, monkey-handed, just right to reach the key. Then the film loops, and the hand reaching for the key in the first shot is Joe's. Each of them evolves into the other, and it never ends. It is silly, not scientific, and nobody is hurt: both come out ahead, and both are in on the joke. See [story/story.md](story/story.md) for the loop logic.
+
 **[Watch the animatic and storyboard](https://janussanders.github.io/joe-and-the-mischievous-monkey/)**
 
 ![Meet Joe](assets/original/joe.jpg)
