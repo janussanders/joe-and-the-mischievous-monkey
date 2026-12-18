@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joe and the Mischievous Monkey · one-room prototype</title>
+<style>
+body{margin:0;background:#161412;color:#dad7c6;font:16px/1.5 "Bradley Hand","Comic Sans MS",cursive;text-align:center}
+canvas{width:min(100vw,960px);height:auto;background:#dad7c6;touch-action:none;display:block;margin:0 auto}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px}
+button{font:inherit;background:#dad7c6;color:#161412;border:0;border-radius:8px;padding:8px 18px;touch-action:none;user-select:none}
+a{color:#e8c33c}
+</style>
+<canvas id="c" width="960" height="540" aria-label="Game room"></canvas>
+<nav><button data-k="ArrowLeft">◀</button><button data-k="ArrowRight">▶</button><button data-k="ArrowUp">Jump</button><button data-k="e">Use (E)</button><button data-k="q">Swap (Q)</button><button data-k="r">Restart (R)</button></nav>
+<p>Arrows or WASD to move · E use · Q swap · <a href="../">storyboard</a></p>
+<script>
+const cv=document.getElementById('c'),x=cv.getContext('2d'),INK='#161412',PAPER='#dad7c6',Y='#e8c33c';
+const img={};for(const n of['joe','monkey','key']){img[n]=new Image();img[n].src=`../assets/cutouts/${n}.png`}
+const FLOOR=480,LIGHT={l:360,r:560},SHELVES=[{x:640,y:370,w:130},{x:790,y:265,w:150}],SWITCH={x:885,y:265},DOOR={x:40};
+let G,keys={},loop=1;
+const body=(px,w,h,jump,jumps)=>({x:px,y:FLOOR,vy:0,w,h,jump,jumps,left:0,face:1});
+function reset(){G={joe:body(150,60,150,10,1),mm:body(720,80,95,12,2),who:'joe',awake:false,trapped:false,lamps:true,key:{x:460,y:FLOOR,holder:null},arm:0,done:false,msg:'The key is just sitting there.',t:0};G.mm.y=FLOOR;G.mm.face=-1}
+const cur=()=>G[G.who];
+function near(a,px,py,d){return Math.hypot(a.x-px,a.y-py)<d}
+function use(){
+  const p=cur(),k=G.key;
+  if(G.who==='joe'){
+    if(k.holder==='joe'&&G.trapped)G.msg='Joe holds the key out. His arm is too short to reach the switch.';
+    else if(!k.holder&&near(p,k.x,k.y,70)){k.holder='joe';G.msg='Got it.'}
+    else G.msg='Nothing to use here.';
+    return}
+  G.arm=18;p.ext=170;
+  const hand=p.x+p.face*170;
+  if(k.holder==='joe'&&between(G.joe.x,p.x,hand)&&Math.abs(G.joe.y-p.y)<60){k.holder='mm';G.msg='A long arm slips between the stripes and takes the key.'}
+  else if(!k.holder&&between(k.x,p.x,hand)&&Math.abs(k.y-p.y)<60){k.holder='mm';G.msg='The key! Now, what turns the lamps off?'}
+  else if(near(p,SWITCH.x,SWITCH.y,90)){
+    if(k.holder==='mm'){G.lamps=false;G.trapped=false;G.msg='CLACK. Lamps off. Walk them both to the door.'}
+    else G.msg='The switch has a keyhole.'}
+  else G.msg='The arm stretches... and finds nothing.';
+}
+const between=(v,a,b)=>v>=Math.min(a,b)-30&&v<=Math.max(a,b)+30;
+function step(b,ctl){
+  let dx=0;if(ctl&&!G.done){if(keys.ArrowLeft||keys.a)dx-=4;if(keys.ArrowRight||keys.d)dx+=4}
+  if(dx)b.face=Math.sign(dx);
+  let nx=Math.max(30,Math.min(930,b.x+dx));
+  if(G.lamps&&G.trapped&&b===G.joe)nx=Math.max(LIGHT.l+25,Math.min(LIGHT.r-25,nx));
+  if(G.lamps&&G.trapped&&b===G.mm&&nx>LIGHT.l-10&&nx<LIGHT.r+10)nx=b.x; // the light keeps others out
+  b.x=nx;const was=b.y;b.vy+=.6;b.y+=b.vy;
+  let ground=b.y>=FLOOR?FLOOR:null;
+  for(const s of SHELVES)if(b.vy>=0&&was<=s.y&&b.y>=s.y&&b.x>s.x-20&&b.x<s.x+s.w+20)ground=s.y;
+  if(ground!==null){b.y=ground;b.vy=0;b.left=b.jumps}
+}
+function jump(){const b=cur();if(b.left>0&&!G.done){b.vy=-b.jump;b.left--}}
+function swap(){if(!G.awake){G.msg='The monkey is asleep. It only dreams of bananas.';return}G.who=G.who==='joe'?'mm':'joe';G.msg=G.who==='mm'?'You are the monkey. E stretches your long arm.':'You are Joe.'}
+function update(){
+  G.t++;if(G.arm)G.arm--;
+  step(G.joe,G.who==='joe');step(G.mm,G.who==='mm');
+  if(G.lamps&&!G.trapped&&G.joe.x>LIGHT.l+25&&G.joe.x<LIGHT.r-25){
+    G.trapped=true;
+    if(!G.awake){G.awake=true;G.who='mm';G.msg='The light locks around Joe. The monkey wakes, eats the banana... and thinks like him.'}
+  }
+  if(!G.done&&!G.lamps&&Math.abs(G.joe.x-DOOR.x)<50&&Math.abs(G.mm.x-DOOR.x)<60){G.done=true;G.msg='Out they go. Press R: it all begins again.'}
+}
+function line(pts,w=4,fill){x.beginPath();pts.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));if(fill){x.closePath();x.fillStyle=fill;x.fill()}x.lineWidth=w;x.strokeStyle=INK;x.stroke()}
+function sprite(n,px,py,h,flip){const i=img[n];if(!i.complete||!i.width)return;const w=h*i.width/i.height;x.save();x.translate(px,py);if(flip)x.scale(-1,1);x.drawImage(i,-w/2,-h,w,h);x.restore()}
+function banana(px,py,peel){x.save();x.translate(px,py);x.beginPath();x.moveTo(-22,-14);x.quadraticCurveTo(0,8,24,-18);x.quadraticCurveTo(2,-2,-22,-14);x.fillStyle=peel?'#4a3b1c':Y;x.fill();x.lineWidth=3;x.strokeStyle=INK;x.stroke();x.restore()}
+function draw(){
+  x.fillStyle=PAPER;x.fillRect(0,0,960,540);x.strokeStyle='#b9b8a8';x.lineWidth=1;
+  for(let i=0;i<960;i+=24){x.beginPath();x.moveTo(i,0);x.lineTo(i,540);x.stroke()}
+  for(let i=0;i<540;i+=24){x.beginPath();x.moveTo(0,i);x.lineTo(960,i);x.stroke()}
+  line([[10,FLOOR],[950,FLOOR]],6);
+  line([[10,FLOOR],[10,300],[75,300],[75,FLOOR]],5,G.lamps?PAPER:INK);
+  for(const s of SHELVES)line([[s.x,s.y],[s.x+s.w,s.y]],9);
+  line([[SWITCH.x-18,200],[SWITCH.x+18,200],[SWITCH.x+18,250],[SWITCH.x-18,250]],4,PAPER);
+  line([[SWITCH.x,225],[SWITCH.x+(G.lamps?0:16),G.lamps?205:240]],6);
+  line([[460,0],[460,50]]);line([[430,80],[445,50],[475,50],[490,80]],5,PAPER);
+  if(G.lamps){const a=G.trapped?.75:.22;x.save();for(let i=0;i<6;i++){const bx=LIGHT.l+i*40;x.fillStyle=`rgba(22,20,18,${a*.45})`;x.beginPath();x.moveTo(452+i*3,82);x.lineTo(458+i*3,82);x.lineTo(bx+12,FLOOR);x.lineTo(bx-4,FLOOR);x.fill()}x.restore()}
+  if(!G.awake&&loop<2)banana(770,FLOOR,false);else banana(775,FLOOR,true);
+  const k=G.key;if(!k.holder)sprite('key',k.x,k.y,58);
+  const bob=b=>b.vy===0&&(keys.ArrowLeft||keys.ArrowRight||keys.a||keys.d)&&cur()===b?Math.abs(Math.sin(G.t/5))*5:0;
+  const j=G.joe,m=G.mm;
+  sprite('joe',j.x,j.y-bob(j),j.h,j.face<0);
+  if(G.awake)sprite('monkey',m.x,m.y-bob(m),m.h,m.face<0);else{x.save();x.translate(m.x,m.y);x.rotate(-1.4);sprite('monkey',20,30,m.h,false);x.restore();x.fillStyle=INK;x.font='28px cursive';x.fillText('z z z',m.x+20,m.y-70)}
+  if(G.arm){const hx=m.x+m.face*170,hy=m.y-45;line([[m.x+m.face*20,hy],[hx,hy]],10);line([[hx,hy-10],[hx+m.face*14,hy],[hx,hy+10]],4)}
+  if(k.holder){const b=G[k.holder];sprite('key',b.x+b.face*30,b.y-b.h*.35,46,b.face<0)}
+  const c=cur();line([[c.x-10,c.y-c.h-22],[c.x,c.y-c.h-10],[c.x+10,c.y-c.h-22]],4,Y);
+  x.fillStyle=INK;x.font='22px "Bradley Hand",cursive';x.textAlign='center';x.fillText(G.msg,480,520);x.textAlign='left';x.fillText('loop '+loop,20,30);
+}
+function press(k){
+  if(k==='r'){if(G.done)loop++;reset();return}
+  if(k==='ArrowUp'||k==='w'||k===' ')jump();else if(k==='e')use();else if(k==='q')swap();
+  keys[k]=true}
+addEventListener('keydown',e=>{const k=e.key.length>1?e.key:e.key.toLowerCase();if(k.startsWith('Arrow')||k===' ')e.preventDefault();if(!e.repeat)press(k)});
+addEventListener('keyup',e=>{keys[e.key.length>1?e.key:e.key.toLowerCase()]=false});
+addEventListener('blur',()=>keys={});
+for(const b of document.querySelectorAll('button')){const k=b.dataset.k;b.onpointerdown=e=>{e.preventDefault();press(k)};b.onpointerup=b.onpointerleave=b.onpointercancel=()=>keys[k]=false}
+reset();
+let last=0,acc=0;requestAnimationFrame(function f(t){acc+=Math.min(100,t-(last||t));last=t;while(acc>=16){update();acc-=16}draw();requestAnimationFrame(f)});
+</script></html>

@@ -50,7 +50,7 @@ figure{{margin:0;background:#232120;border-radius:8px;overflow:hidden}}img{{widt
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}
 #player{{max-width:640px}}button{{font:inherit;padding:6px 18px}}</style></head><body>
 <h1>{e(D['title'])}</h1>
-<p>A looping wordless cartoon by {e(D['creator'])}. <a href="live-action/">Realistic cel edition</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
+<p>A looping wordless cartoon by {e(D['creator'])}. <a href="live-action/">Realistic cel edition</a> · <a href="play/">Play the one-room prototype</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
 <h2>Animatic</h2><div id="player"><img id="f" src="{S[0]['art']}" alt=""><p id="c">{e(S[0]['action'])}</p><button id="b">Play</button></div>
 <h2>Storyboard</h2><div class="grid">{cards}</div>
 <script>const S={play};let i=0,t=null;const f=document.getElementById("f"),c=document.getElementById("c"),b=document.getElementById("b");
