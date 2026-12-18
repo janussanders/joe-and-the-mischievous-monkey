@@ -1,12 +1,14 @@
-# Storybook fantasy edition
+# Realistic cel edition
 
-A playful, puppet-and-miniature take on *Joe and the Mischievous Monkey*. The ink cartoon stays the original. (The folder keeps the name `live-action` so shared links still work.)
+Realistic characters and lighting, drawn and animated like cels, for *Joe and the Mischievous Monkey*. The ink cartoon is a separate edition. (The folder keeps the name `live-action` so shared links still work.)
+
+This edition uses a laboratory and a trap made of light. Where the shared story notes mention a Puzzle Gazebo or a cage, use the world below instead.
 
 ## Tone
-Fantasy, humor and ease. It is meant to free the mind in a playful way. No animal suffers and nothing reads as captivity.
+Playful mystery: a shadowy laboratory, long corridors, tricks of light and a monkey nobody quite understands. Curious and magical, never frightening or cruel. No animal is caged or suffering; the trap is an illusion.
 
 ## The world
-A fantasy treehouse workshop with crooked shelves, bubbling rainbow jars and round windows open to the sky. The 'cage' is now the Puzzle Gazebo: a roomy, open-roofed garden pavilion of curly golden lattice with cushions, a swing and lanterns. It is a game of keep-away between two friends; either could climb out, but the game says you leave only through the gate.
+A laboratory of pipes, glassware, hanging lamps and porthole corridors. The lab has a Light Lock: its lamps throw stripes of light and shadow that look like bars. Nothing solid holds anyone, but whoever stands inside the pattern cannot step out until the lamps are turned off with the MASTER KEY. Only a monkey's long arm can slip through a gap. Because the stripes look the same from both sides, no one can tell who is inside.
 
 ## Files
 - `prompts.json`: story line, sound, image and motion prompts for all 23 shots

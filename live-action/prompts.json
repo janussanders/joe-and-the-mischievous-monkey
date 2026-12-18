@@ -1,169 +1,169 @@
 {
- "image_style": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3",
- "motion_style": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening",
+ "image_style": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3",
+ "motion_style": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent",
  "shots": {
   "SH01": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Close-up of a fluffy puppet paw wiggling through curly golden lattice toward a big storybook key with a paper tag reading MASTER KEY, on a mossy tiled floor. A droopy brown banana peel lies beside it. Only the paw and arm show.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. The fingers wiggle and stretch like taffy, stopping just short. The tag twirls once.",
-   "action": "A fuzzy hand wiggles through golden lattice toward the MASTER KEY. An old banana peel naps nearby.",
-   "sound": "Stretch squeak, tiny chime"
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Extreme close-up. A lamp hanging in a shadowy laboratory throws stripes of light and shadow across a tiled floor. A dark paw reaches out of the stripes toward a big old key with a tag reading MASTER KEY, beside a withered banana peel. Only the paw and arm show.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Camera locked. The paw stretches, trembling, just short of the key. The lamp hums, the stripes flicker once and the tag turns.",
+   "action": "A hairy hand strains through stripes of lamp shadow for the tagged MASTER KEY. An old, blackened banana peel lies on the floor.",
+   "sound": "Strain. A lamp hums."
   },
   "SH02": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Full shot of Joe, a grown-up cartoon-like inventor puppet with tall spiky hair, one forehead curl, huge round eyes, angular ears each with a little x freckle, long white lab coat and striped shirt, polishing a big golden key. A softly glowing banana sits on his workbench.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. Joe rocks on his heels, polishes the key and whistles as bubbles drift up from the jars.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Full shot in a cluttered, glowing laboratory. Joe, a grown-up young inventor with tall spiky hair, one forehead curl, huge curious eyes, angular ears each with a little x freckle, white lab coat and striped shirt, polishes a long key; a faintly glowing banana sits on his bench among flasks.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Slow push in. Joe polishes the key and whistles while coloured liquids bubble behind him.",
    "action": "Meet Joe, a very pleased young inventor, polishing his key beside his experiment: a glowing banana.",
    "sound": "Cheerful whistling"
   },
   "SH03": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. High view of the mossy floor beside the golden lattice: the big key with its MASTER KEY tag next to a glowing banana.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. The key bounces twice and settles. The banana pulses with light. Joe's shadow skips away.",
-   "action": "Joe sets the key down by the gazebo and forgets it, banana and all.",
-   "sound": "Clink, fading footsteps"
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. High angle on the laboratory floor at the edge of the striped lamp light: the tagged key beside a faintly glowing banana.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. The key settles. The banana pulses. Joe's long shadow slides away.",
+   "action": "Joe sets the key down at the edge of the lamplight and forgets it, banana and all.",
+   "sound": "Clink. Footsteps fade."
   },
   "SH04": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Medium shot in the Puzzle Gazebo: a round, fluffy puppet monkey with round ears each with a little x freckle, an x-shaped patch of fur on its tummy, a huge grin and a curly tail, holding a glowing banana among cushions and lanterns.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. The monkey bites, puffs up like a balloon, hiccups sparkles, and lands standing tall with bright clever eyes.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Medium shot under a hanging lamp in the striped light: a small, expressive, monkey with x freckles on its round ears, an x-shaped tuft on its chest and a sly grin, holding a faintly glowing banana, glassware behind.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. It bites, freezes, and the lamp surges. A ripple runs from tail to tuft and its eyes turn knowing.",
    "action": "The monkey nibbles the glowing banana and gets a brilliant idea.",
-   "sound": "Crunch, rising sparkle hum"
+   "sound": "Crunch, then a rising hum"
   },
   "SH05": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Close-up of the fluffy monkey holding the MASTER KEY tag to its nose, cross-eyed with concentration.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. Its eyes follow the letters, its lips shape two words, and a tiny lantern pops alight over its head.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Close-up of the monkey reading the MASTER KEY tag, half its face in lamp light, half in shadow.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Slow push in. Its eyes track the letters, its lips shape two words, then it glances straight into the camera.",
    "action": "It reads the tag.",
-   "sound": "A thoughtful 'hmm'"
+   "sound": "Music stops"
   },
   "SH06": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Same view as the opening: the fluffy paw curls around the big tagged key beside the old peel.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. The arm springs back like elastic, taking the key with it.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Same view as the opening: the paw closes around the tagged key beside the old peel.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. The paw slips the key back through a gap between the stripes.",
    "action": "The long fuzzy arm hooks the key.",
-   "sound": "Stretch squeak, ting!"
+   "sound": "Creeeak... ting!"
   },
   "SH07": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Low view of the monkey outside the open golden gate, holding the key high, confetti petals in the air.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. A deep theatrical bow, then a happy hop.",
-   "action": "Out of the gate, the monkey takes a bow.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Low angle: the monkey stands outside the striped light holding the key high, a huge shadow of itself on the wall.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. It bows. Its shadow bows a moment later than it does.",
+   "action": "Out in the open, the monkey takes a bow.",
    "sound": "Ta-da!"
   },
   "SH08": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. The monkey swings from a vine of paper lanterns across the treehouse, pages and colorful bubbles flying.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. A looping swing; papers flutter like birds and bubbles pop into confetti.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. The monkey swings from overhead pipes across the laboratory, papers and bubbling glassware scattering.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Fast whip pan following the swing through pools of light and shadow.",
    "action": "It swings across the workshop in a joyful mess.",
-   "sound": "Whoosh, giggles, pop-pop-pop"
+   "sound": "Whoosh, crash"
   },
   "SH09": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Wide shot of the empty Puzzle Gazebo, gate open, swing still moving, Joe frozen with a teacup.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. The swing keeps rocking. Joe's teacup tilts and pours in slow motion.",
-   "action": "Joe returns: the gazebo is empty.",
-   "sound": "Gone! (slide whistle)"
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Wide shot of the laboratory: an empty pool of striped lamp light, Joe frozen with a teacup, a monkey-shaped shadow by the far door.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. The lamp swings gently. The shadow slips through the door on its own.",
+   "action": "Joe returns. The striped light is empty, and a monkey's shadow slips out of the doorway.",
+   "sound": "Gone! A lamp creaks."
   },
   "SH10": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Close-up of Joe's face, huge round eyes, spiky hair drooping.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. His eyes boing wide and his hair springs upright.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Extreme close-up of Joe's face, stripes of light across it, eyes wide.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. His eyes flick to the empty floor. A stripe of light slides across them.",
    "action": "Joe realizes where the key was.",
    "sound": "Gulp"
   },
   "SH11": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. A curving treehouse hallway of round, candy-colored doors all standing open. Joe stoops to pick up the key.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. Doors pop open one after another, releasing butterflies. Joe pockets the key with a pat.",
-   "action": "Doors swing open down the hall. Joe finds the dropped key and pockets it.",
-   "sound": "Boing, boing, jingle"
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. A long mysterious corridor in one-point perspective, porthole doors swinging open, one lamp pooling amber light. Joe stoops to pocket the tagged key; a monkey shadow crosses a far wall.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Slow dolly forward. Doors clack open one after another and the lamps light in turn.",
+   "action": "Doors swing open down a shadowy corridor. Joe finds the dropped key and pockets it in his coat.",
+   "sound": "Clack. Clack. Jingle."
   },
   "SH12": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. A round doorway; Joe's white coat on a curly hook with the key tag and round glasses peeking from the pocket, Joe in striped shirt stepping through.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. The coat sways. Joe rolls up his sleeves and skips away.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. A dark round-topped doorway off the corridor; Joe's white coat on a hook with the key tag and round glasses in the pocket; Joe in striped shirt walking into the dark.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. The coat sways. Joe rolls up his sleeves and fades into the doorway.",
    "action": "Joe hangs up his coat, key and spare glasses and all, and skips on.",
-   "sound": "Coat hook creak, humming"
+   "sound": "Coat hook creaks"
   },
   "SH13": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. The fluffy monkey in Joe's enormous white coat and round glasses, sleeves flopping, proudly polishing the key.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. It buttons up, trips on the hem, recovers with dignity and polishes exactly like Joe.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. The monkey in Joe's oversized white coat and round glasses, under a lamp, polishing the key, its shadow on the wall shaped like Joe.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. It buttons the coat, pushes up the glasses and polishes exactly like Joe while its shadow copies Joe's posture.",
    "action": "The monkey tries on the coat and glasses and becomes a little bit Joe.",
    "sound": "Joe's whistle, note for note"
   },
   "SH14": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Joe in striped shirt tiptoeing across a dim, cozy room of floating lanterns toward a glowing half-eaten banana. No lattice visible.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. He tiptoes; each step lights a floor tile.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Low angle: Joe creeps into a dark laboratory room after a glowing half banana; two curious eyes watch from the darkness. No stripes of light yet.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. He tiptoes forward. The eyes blink, and vanish.",
    "action": "Joe follows a half banana, not noticing where he is.",
-   "sound": "Tiptoe plinks"
+   "sound": "Floorboard squeak"
   },
   "SH15": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Back view of the monkey in the white coat, new spiky tuft between its round ears, busy tying a parcel that is hidden.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. Elbows flapping as it ties a big bow; spikes pop up one at a time.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Back view of the monkey in the white coat under a single lamp, a new spiky tuft between its ears, tying something hidden.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Elbows move as it ties a knot; spikes rise one by one against the lamp glow.",
    "action": "Spiky hair sprouting, the monkey ties something up.",
-   "sound": "Squeaky knot"
+   "sound": "A knot squeaks"
   },
   "SH16": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Tight two-shot with curly golden lattice running top to bottom between them, plain glowing background. The monkey in coat, glasses and spikes offers a bow-tied parcel with the tag dangling; Joe reaches through, beaming.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. The monkey gives a huge fake sniffle and hands it over. Joe hugs the parcel. Camera never moves.",
-   "action": "Through the lattice, the monkey 'surrenders' a parcel.",
-   "sound": "Tiny victory violin"
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Tight two-shot, stripes of light and shadow dividing them, dark plain background, both lit alike. The monkey in coat, glasses and spikes offers a wrapped bundle with a tag; Joe reaches through.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Camera locked. The monkey droops and hands it over. Joe takes it, beaming. Show no floor or walls.",
+   "action": "Stripes of light fall between them. The monkey, in glasses and spiky hair, sadly offers a bundle with the tag hanging out. Joe reaches through.",
+   "sound": "Soft victorious violin"
   },
   "SH17": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Close-up of Joe unwrapping a ribbon parcel to find half a banana wearing the MASTER KEY tag.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. The wrapping flops open. His grin slides into a puzzled squint.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Close-up of Joe unwrapping a bundle to find half a banana wearing the MASTER KEY tag, stripes of shadow across him.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. He unwraps, stops, and his smile turns to a puzzled squint.",
    "action": "Inside: half a banana wearing the tag.",
-   "sound": "Violin stops with a plink"
+   "sound": "Violin stops"
   },
   "SH18": {
    "keyframe_role": "end",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Wide shot of the sunny Puzzle Gazebo: Joe sits inside on cushions holding half a banana, sheepish and smiling; outside, the monkey in coat and glasses twirls the real key.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. Fast pull back from Joe's face. The gate swings shut with a ding, confetti falls, both crack up.",
-   "action": "Surprise: Joe is the one in the gazebo, and the monkey laughs with him.",
-   "sound": "Bell ding! and giggles"
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Wide shot: Joe stands surprised inside the striped cone of lamp light holding half a banana; outside it, the monkey in coat and glasses twirls the real key.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Fast pull back from Joe's face. Lamps slam on one by one and the stripes drop into place around him. He laughs in disbelief.",
+   "action": "Joe is the one inside the light, and the monkey has the real key.",
+   "sound": "CLACK of lamps, then a chuckle"
   },
   "SH19": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. High view: the monkey's paw setting the tagged key on the tiles just outside the lattice, coat hem behind.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. It places the key, nudges it an inch, pats it and winks out of frame.",
-   "action": "The monkey leaves the key just out of reach: your turn.",
-   "sound": "Clink, footsteps"
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. High angle: the monkey's paw sets the tagged key just outside the striped light, coat hem behind.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. It places the key, nudges it an inch and melts into shadow.",
+   "action": "The monkey ties the tag back on, sets the key just outside the stripes and strolls off in the coat.",
+   "sound": "Clink. Footsteps fade."
   },
   "SH20": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Joe inside the gazebo, comically stretching his short arm toward the key, half banana in the other hand, thinking hard.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. A long funny pause between glances: key, arm, banana.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Joe inside the striped light compares his short arm, the key outside and the half banana.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Slow push in. A long pause between each glance. The lamp flickers.",
    "action": "Joe compares the key, his arm and the banana.",
-   "sound": "One water-drop plink"
+   "sound": "Silence, one drip"
   },
   "SH21": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Close-up of Joe biting the glowing banana as soft golden fuzz puffs out along his arm, surrounded by sparkles; he looks tickled.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. He chews, giggles, and his arm stretches long and fuzzy like a plush toy.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Close-up of Joe biting the faintly glowing banana as fur ripples up his arm, lamp stripes across him.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. He chews; the fur spreads and his arm lengthens. His shadow already has a tail.",
    "action": "Joe takes a bite and gets delightfully fuzzy.",
-   "sound": "Crunch, the same sparkle hum"
+   "sound": "Crunch, the same rising hum"
   },
   "SH22": {
    "keyframe_role": "start",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. A curving candy-colored hallway. Seen from behind, glancing back with a friendly wink, a cute half-Joe half-monkey character: white coat, round glasses, spiky hair, one angular ear and one round ear, one shoe and one bare paw, curly tail.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. It skips away with a lopsided bounce, leaving shoe and paw prints that glow.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Down the long amber-lit corridor, seen from behind and glancing back: a half-Joe, half-monkey character in white coat and round glasses, spiky hair, one angular and one round ear, one shoe, one paw, curled tail.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. It walks away through pools of light, appearing as Joe in one pool and monkey in the next.",
    "action": "Half Joe, half monkey, strolling off happily.",
-   "sound": "Whistle and chirp, fading"
+   "sound": "Joe's whistle and a monkey's chirp, fading"
   },
   "SH23": {
    "keyframe_role": "end",
-   "image_prompt": "Whimsical storybook fantasy film, handmade puppet-and-miniature world, soft rounded shapes, big expressive eyes, warm golden light, gentle pastel colors with banana yellow the brightest, playful and cozy, not photorealistic, 4:3. Close-up of a fluffy puppet paw wiggling through curly golden lattice toward a big storybook key with a paper tag reading MASTER KEY, on a mossy tiled floor. A droopy brown banana peel lies beside it. Only the paw and arm show.",
-   "motion_prompt": "Playful storybook puppet animation, bouncy squash-and-stretch movement, soft magical light, everyone safe and having fun. Keep the characters' design steady; no realism, nothing frightening. Joe's newly fuzzy arm wiggles through the lattice and settles into exactly the pose of the final frame.",
+   "image_prompt": "Hand-painted cel animation frame with realistic characters and lighting: lifelike anatomy and proportions, clean ink outlines, flat cel shading with crisp shadow shapes over a detailed painted laboratory background, cinematic amber lamplight and deep teal shadows, playful mystery, not a photograph, not 3D, 4:3. Extreme close-up. A lamp hanging in a shadowy laboratory throws stripes of light and shadow across a tiled floor. A dark paw reaches out of the stripes toward a big old key with a tag reading MASTER KEY, beside a withered banana peel. Only the paw and arm show.",
+   "motion_prompt": "Traditional cel animation on twos with realistic weight and movement, steady ink outlines, cel shadows that shift with the lamps, painted background held still. No photorealism, no 3D, no puppets, nothing frightening; keep character designs consistent. Joe's newly arm reaches out of the stripes and settles into exactly the pose of the final frame.",
    "reuse_keyframe_of": "SH01",
    "action": "The fuzzy hand, now Joe's, reaches for the key again.",
-   "sound": "Stretch squeak, tiny chime"
+   "sound": "Strain. A lamp hums."
   }
  },
- "world": "A fantasy treehouse workshop with crooked shelves, bubbling rainbow jars and round windows open to the sky. The 'cage' is now the Puzzle Gazebo: a roomy, open-roofed garden pavilion of curly golden lattice with cushions, a swing and lanterns. It is a game of keep-away between two friends; either could climb out, but the game says you leave only through the gate."
+ "world": "A laboratory of pipes, glassware, hanging lamps and porthole corridors. The lab has a Light Lock: its lamps throw stripes of light and shadow that look like bars. Nothing solid holds anyone, but whoever stands inside the pattern cannot step out until the lamps are turned off with the MASTER KEY. Only a monkey's long arm can slip through a gap. Because the stripes look the same from both sides, no one can tell who is inside."
 }
