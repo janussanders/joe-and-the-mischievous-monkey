@@ -41,6 +41,18 @@ cards = "".join(
     + f'<details><summary>Motion prompt</summary><p>Keyframe is the {s["keyframe_role"]} frame. Cut to {s["duration_s"]}s.</p><p>{e(s["motion_prompt"])}</p></details>'
     + '</figcaption></figure>' for s in S)
 play = json.dumps([[s["art"], s["duration_s"], s["action"]] for s in S])
+def _media():
+    vids=[("SH05","The monkey","Cel animation test: the SH05 still, animated by Higgsfield (Kling 4.5 Preview)."),
+          ("SH18","Joe","Cel animation test: the SH18 still, animated by Higgsfield (Kling 4.5 Preview).")]
+    out=""
+    for k,name,cap in vids:
+        if (R/f"live-action/videos/{k}.mp4").exists():
+            out+=f'<figure><video controls muted loop playsinline preload="metadata" poster="live-action/keyframes/{k}.jpg" src="live-action/videos/{k}.mp4"></video><figcaption><b>{name}</b> ({k})<p>{cap}</p></figcaption></figure>'
+    h="<h2>Cel animation tests</h2><p>Two stills from the classic cel edition, brought to life. The monkey first, then Joe.</p><div class=\"grid vids\">"+out+"</div>" if out else ""
+    art=sorted((R/"assets/original").glob("*.jpg"))
+    h+="<h2>The original drawings</h2><p>Janus Hughes\u2019s sketchbook drawings that started it all.</p><div class=\"grid\">"+"".join(f'<figure><img src="assets/original/{f.name}" alt="{f.stem}" loading="lazy"><figcaption>{f.stem.replace("-"," ")}</figcaption></figure>' for f in art)+"</div>"
+    return h
+media=_media()
 (R/"index.html").write_text(f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>{e(D['title'])}</title>
@@ -48,10 +60,11 @@ play = json.dumps([[s["art"], s["duration_s"], s["action"]] for s in S])
 a{{color:#e8c84a}}.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}}
 figure{{margin:0;background:#232120;border-radius:8px;overflow:hidden}}img{{width:100%;aspect-ratio:4/3;object-fit:contain;background:#000}}
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}
-#player{{max-width:640px}}button{{font:inherit;padding:6px 18px}}</style></head><body>
+#player{{max-width:640px}}video{{width:100%;aspect-ratio:4/3;background:#000;display:block}}.vids{{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}}button{{font:inherit;padding:6px 18px}}</style></head><body>
 <h1>{e(D['title'])}</h1>
 <p>A looping wordless cartoon by {e(D['creator'])}. <a href="live-action/">Classic cel edition</a> · <a href="play/">Play the one-room prototype</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
 <p><b>A funny take on evolution:</b> the monkey eats the banana and gets smart like Joe; Joe eats it and goes fuzzy like the monkey, then it loops, so each becomes the other forever. Silly, not scientific, and nobody is hurt.</p>
+{media}
 <h2>Animatic</h2><div id="player"><img id="f" src="{S[0]['art']}" alt=""><p id="c">{e(S[0]['action'])}</p><button id="b">Play</button></div>
 <h2>Storyboard</h2><div class="grid">{cards}</div>
 <script>const S={play};let i=0,t=null;const f=document.getElementById("f"),c=document.getElementById("c"),b=document.getElementById("b");
