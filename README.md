@@ -20,6 +20,9 @@ This is a humorous take on the theory of evolution, told with no words. A monkey
 
 Agents working in a clone should start with [AGENTS.md](AGENTS.md).
 
+## How long this took
+From the first sketchbook session (Dec 16, 2026, 1:01 pm Hawaii time) to the final published page (Dec 18, 2026, about 10:45 am), the project took about 46 hours of elapsed time over three days. That clock includes breaks and waiting, and it covers the story, storyboard, ink and classic animation editions, 23 rendered stills, two animation tests, the platformer prototype, the PDF and this site.
+
 ## Contents
 | Path | What it is |
 |---|---|
