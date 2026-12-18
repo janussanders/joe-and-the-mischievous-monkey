@@ -51,6 +51,7 @@ figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}
 #player{{max-width:640px}}button{{font:inherit;padding:6px 18px}}</style></head><body>
 <h1>{e(D['title'])}</h1>
 <p>A looping wordless cartoon by {e(D['creator'])}. <a href="live-action/">Classic cel edition</a> · <a href="play/">Play the one-room prototype</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
+<p><b>A funny take on evolution:</b> the monkey eats the banana and gets smart like Joe; Joe eats it and goes fuzzy like the monkey, then it loops, so each becomes the other forever. Silly, not scientific, and nobody is hurt.</p>
 <h2>Animatic</h2><div id="player"><img id="f" src="{S[0]['art']}" alt=""><p id="c">{e(S[0]['action'])}</p><button id="b">Play</button></div>
 <h2>Storyboard</h2><div class="grid">{cards}</div>
 <script>const S={play};let i=0,t=null;const f=document.getElementById("f"),c=document.getElementById("c"),b=document.getElementById("b");
@@ -86,6 +87,6 @@ for s in base:
 img,.none{{width:100%;aspect-ratio:4/3;object-fit:contain;background:#000}}.none{{display:flex;align-items:center;justify-content:center;color:#777}}
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}</style></head><body>
 <p><a href="../">&larr; Ink edition</a></p><h1>{e(D['title'])}: classic cel edition</h1>
-<p>Classic cel animation in a mysterious laboratory, where the trap is made of light. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="prompts.json">prompts.json</a></p>
+<p>Classic cel animation in a mysterious laboratory, where the trap is made of light. <b>A funny take on evolution:</b> the monkey eats the banana and gets smart like Joe; Joe eats it and goes fuzzy like the monkey, then it loops, so each becomes the other forever. Silly, not scientific, and nobody is hurt. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="prompts.json">prompts.json</a></p>
 <div class="grid">{cards}</div></body></html>""")
 print("built live-action")
