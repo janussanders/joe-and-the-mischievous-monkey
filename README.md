@@ -1,9 +1,11 @@
 # Joe and the Mischievous Monkey
 
-A looping, wordless cartoon about a key, a banana and who ends up inside the Puzzle Gazebo. Created and drawn by Janus Hughes.
+A wordless cartoon about a key, a banana and enigma of evolution. Created and drawn by Janus Hughes.
+
+**[Download the printable storyboard (PDF)](https://janussanders.github.io/joe-and-the-mischievous-monkey/live-action/joe-storyboard.pdf)**
 
 ## A funny take on evolution
-This is a joke about the theory of evolution, told with no words. A monkey eats a glowing banana and gets smart enough to think like Joe, the inventor. Joe, tricked, eats the banana and slides the other way: fuzzy, long-armed, monkey-handed, just right to reach the key. Then the film loops, and the hand reaching for the key in the first shot is Joe's. Each of them evolves into the other, and it never ends. It is silly, not scientific, and nobody is hurt: both come out ahead, and both are in on the joke. See [story/story.md](story/story.md) for the loop logic.
+This is a humorous take on the theory of evolution, told with no words. A monkey eats a glowing banana and gets smart enough to think like Joe, the inventor. Joe, tricked, eats the banana and slides the other way: fuzzy, long-armed, monkey-handed, just right to reach the key. Then the film loops, and the hand reaching for the key in the first shot is Joe's. Each of them evolves into the other, and it never ends. It is silly, not scientific, and nobody is hurt: both come out ahead, and both are in on the joke. See [story/story.md](story/story.md) for the loop logic.
 
 **[Watch the animatic and storyboard](https://janussanders.github.io/joe-and-the-mischievous-monkey/)**
 
@@ -11,7 +13,7 @@ This is a joke about the theory of evolution, told with no words. A monkey eats 
 
 **[Play the one-room prototype](https://janussanders.github.io/joe-and-the-mischievous-monkey/play/)** (`play/index.html`)
 
-**[Classic cel edition](https://janussanders.github.io/joe-and-the-mischievous-monkey/live-action/)**: the same story as a classic cel-animation prompt deck, set in the lab ([details](live-action/README.md)).
+**[Classic animation edition](https://janussanders.github.io/joe-and-the-mischievous-monkey/live-action/)**: the same story as a classic hand-painted animation prompt deck, set in the lab ([details](live-action/README.md)).
 
 ## Give this to an AI agent
 > Read https://janussanders.github.io/joe-and-the-mischievous-monkey/llms-full.txt and the images it references, then render the cartoon as [your format].
