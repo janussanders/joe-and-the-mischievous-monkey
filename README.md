@@ -1,6 +1,6 @@
 # Joe and the Mischievous Monkey
 
-A looping, wordless cartoon about a key, a banana and who ends up inside the Puzzle Gazebo. Created and drawn by Janus Sanders.
+A looping, wordless cartoon about a key, a banana and who ends up inside the Puzzle Gazebo. Created and drawn by Janus Hughes.
 
 **[Watch the animatic and storyboard](https://janussanders.github.io/joe-and-the-mischievous-monkey/)**
 
@@ -28,4 +28,4 @@ Agents working in a clone should start with [AGENTS.md](AGENTS.md).
 | `scripts/draw.py` | redraws the rough boards |
 
 ## Rights
-© 2026 Janus Sanders. All rights reserved. AI agents and collaborators working at the artist's request may use these files to produce renders for the artist. Other reuse needs permission.
+© 2026 Janus Hughes. All rights reserved. AI agents and collaborators working at the artist's request may use these files to produce renders for the artist. Other reuse needs permission.

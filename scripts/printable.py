@@ -28,7 +28,7 @@ with tempfile.TemporaryDirectory() as d:
     cards = [f'<div>{pic(s["id"])}<b>{s["id"]} · {clock(s["start_s"])} · {s["duration_s"]}s</b><p>{html.escape(L[s["id"]]["action"])}</p>'
              f'<p><i>{html.escape(L[s["id"]]["sound"])}</i></p></div>' for s in S]
     pages = [cards[i:i+6] for i in range(0, len(cards), 6)]
-    body = "".join(f'<section><header><span>Joe and the Mischievous Monkey · storyboard</span><span>Janus Sanders · page {n} of {len(pages)}</span></header>'
+    body = "".join(f'<section><header><span>Joe and the Mischievous Monkey · storyboard</span><span>Janus Hughes · page {n} of {len(pages)}</span></header>'
                    f'<div class="g">{"".join(p)}</div></section>' for n, p in enumerate(pages, 1))
     (d/"p.html").write_text(f'<!doctype html><meta charset="utf-8"><style>{CSS}</style>{body}')
     subprocess.run([CHROME, "--headless", "--disable-gpu", "--no-pdf-header-footer", f"--user-data-dir={d/'c'}",
