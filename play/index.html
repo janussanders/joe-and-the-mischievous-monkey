@@ -14,7 +14,7 @@ a{color:#e8c33c}
 const cv=document.getElementById('c'),x=cv.getContext('2d'),INK='#161412',PAPER='#dad7c6',Y='#e8c33c';
 const img={};for(const n of['joe','monkey','key']){img[n]=new Image();img[n].src=`../assets/cutouts/${n}.png`}
 const FLOOR=480,LIGHT={l:360,r:560},SHELVES=[{x:640,y:370,w:130},{x:790,y:265,w:150}],SWITCH={x:885,y:265},DOOR={x:40};
-let G,keys={},loop=1;
+let G,keys={},loop=1,intro={t:0,go:false};
 const body=(px,w,h,jump,jumps)=>({x:px,y:FLOOR,vy:0,w,h,jump,jumps,left:0,face:1});
 function reset(){G={joe:body(150,60,150,10,1),mm:body(720,80,95,12,2),who:'joe',awake:false,trapped:false,lamps:true,key:{x:460,y:FLOOR,holder:null},arm:0,done:false,msg:'The key is just sitting there.',t:0};G.mm.y=FLOOR;G.mm.face=-1}
 const cur=()=>G[G.who];
@@ -50,6 +50,7 @@ function step(b,ctl){
 function jump(){const b=cur();if(b.left>0&&!G.done){b.vy=-b.jump;b.left--}}
 function swap(){if(!G.awake){G.msg='The monkey is asleep. It only dreams of bananas.';return}G.who=G.who==='joe'?'mm':'joe';G.msg=G.who==='mm'?'You are the monkey. E stretches your long arm.':'You are Joe.'}
 function update(){
+  if(intro){if(intro.go&&++intro.t>110){intro=null;G.msg='The key is just sitting there.'}return}
   G.t++;if(G.arm)G.arm--;
   step(G.joe,G.who==='joe');step(G.mm,G.who==='mm');
   if(G.lamps&&!G.trapped&&G.joe.x>LIGHT.l+25&&G.joe.x<LIGHT.r-25){
@@ -61,7 +62,28 @@ function update(){
 function line(pts,w=4,fill){x.beginPath();pts.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));if(fill){x.closePath();x.fillStyle=fill;x.fill()}x.lineWidth=w;x.strokeStyle=INK;x.stroke()}
 function sprite(n,px,py,h,flip){const i=img[n];if(!i.complete||!i.width)return;const w=h*i.width/i.height;x.save();x.translate(px,py);if(flip)x.scale(-1,1);x.drawImage(i,-w/2,-h,w,h);x.restore()}
 function banana(px,py,peel){x.save();x.translate(px,py);x.beginPath();x.moveTo(-22,-14);x.quadraticCurveTo(0,8,24,-18);x.quadraticCurveTo(2,-2,-22,-14);x.fillStyle=peel?'#4a3b1c':Y;x.fill();x.lineWidth=3;x.strokeStyle=INK;x.stroke();x.restore()}
+function drawIntro(){
+  x.fillStyle=PAPER;x.fillRect(0,0,960,540);x.strokeStyle='#b9b8a8';x.lineWidth=1;
+  for(let i=0;i<960;i+=24){x.beginPath();x.moveTo(i,0);x.lineTo(i,540);x.stroke()}
+  for(let i=0;i<540;i+=24){x.beginPath();x.moveTo(0,i);x.lineTo(960,i);x.stroke()}
+  line([[10,FLOOR],[950,FLOOR]],6);
+  line([[600,0],[600,50]]);line([[570,80],[585,50],[615,50],[630,80]],5,PAPER);
+  x.save();for(let i=0;i<5;i++){x.fillStyle='rgba(22,20,18,.12)';x.beginPath();x.moveTo(592+i*4,82);x.lineTo(598+i*4,82);x.lineTo(640+i*46,FLOOR);x.lineTo(610+i*46,FLOOR);x.fill()}x.restore();
+  line([[380,390],[720,390],[720,404],[380,404]],5,PAPER);line([[395,404],[395,FLOOR]],6);line([[705,404],[705,FLOOR]],6);
+  const e=intro.go?Math.min(1,intro.t/80):0,bx=610,by=388;
+  const g=x.createRadialGradient(bx,by-16,2,bx,by-16,60+8*Math.sin(Date.now()/300));g.addColorStop(0,'rgba(232,195,60,.8)');g.addColorStop(1,'rgba(232,195,60,0)');x.fillStyle=g;x.fillRect(bx-80,by-90,160,120);
+  banana(bx,by,false);
+  const jx=300-150*e;
+  sprite('joe',jx,FLOOR,150,intro.go);
+  const kx=intro.go?(jx+40)+(520-(jx+40))*e:jx+45,ky=intro.go?(FLOOR-95)+(388-(FLOOR-95))*e:FLOOR-95;
+  sprite('key',kx,ky,52,false);
+  x.fillStyle=INK;x.font='26px "Bradley Hand",cursive';x.textAlign='center';
+  x.fillText(intro.go?(e<1?'He sets them down...':'...and forgets them.'):'Meet Joe. He has his MASTER KEY and a glowing banana.',480,150);
+  if(!intro.go){x.font='20px "Bradley Hand",cursive';x.fillText('Press any key, or tap, to begin',480,520)}
+  x.textAlign='left';
+}
 function draw(){
+  if(intro)return drawIntro();
   x.fillStyle=PAPER;x.fillRect(0,0,960,540);x.strokeStyle='#b9b8a8';x.lineWidth=1;
   for(let i=0;i<960;i+=24){x.beginPath();x.moveTo(i,0);x.lineTo(i,540);x.stroke()}
   for(let i=0;i<540;i+=24){x.beginPath();x.moveTo(0,i);x.lineTo(960,i);x.stroke()}
@@ -84,13 +106,15 @@ function draw(){
   x.fillStyle=INK;x.font='22px "Bradley Hand",cursive';x.textAlign='center';x.fillText(G.msg,480,520);x.textAlign='left';x.fillText('loop '+loop,20,30);
 }
 function press(k){
-  if(k==='r'){if(G.done)loop++;reset();return}
+  if(intro){if(!intro.go&&k!=='r')intro.go=true;return}
+  if(k==='r'){if(G.done){loop++;intro={t:0,go:false}}reset();return}
   if(k==='ArrowUp'||k==='w'||k===' ')jump();else if(k==='e')use();else if(k==='q')swap();
   keys[k]=true}
 addEventListener('keydown',e=>{const k=e.key.length>1?e.key:e.key.toLowerCase();if(k.startsWith('Arrow')||k===' ')e.preventDefault();if(!e.repeat)press(k)});
 addEventListener('keyup',e=>{keys[e.key.length>1?e.key:e.key.toLowerCase()]=false});
 addEventListener('blur',()=>keys={});
 for(const b of document.querySelectorAll('button')){const k=b.dataset.k;b.onpointerdown=e=>{e.preventDefault();press(k)};b.onpointerup=b.onpointerleave=b.onpointercancel=()=>keys[k]=false}
+cv.onpointerdown=()=>{if(intro&&!intro.go)intro.go=true};
 reset();
 let last=0,acc=0;requestAnimationFrame(function f(t){acc+=Math.min(100,t-(last||t));last=t;while(acc>=16){update();acc-=16}draw();requestAnimationFrame(f)});
 </script></html>
