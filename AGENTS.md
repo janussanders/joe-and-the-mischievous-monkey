@@ -11,11 +11,11 @@ This repository is a complete brief for rendering **Joe and the Mischievous Monk
 One-file version for a model context: `llms-full.txt`. It has all the text above; load the images from `assets/` as well.
 
 ## Rules
-- Files in `assets/original/` are the artist's drawings. They define the look. Do not overwrite them.
+- Files in `assets/original/` are the artist's drawings. They define the look of the characters. Do not overwrite them. Some show barred cages from an early draft: draw the Puzzle Gazebo instead.
 - Files in `assets/rough/` are machine-assembled rough boards: the artist's linework (`assets/cutouts/`) plus drawn additions. Use them for composition and continuity; the originals win on style. (`hand-and-peel.jpg` is an original drawing with a peel added.) Regenerate with `python3 scripts/draw.py` (macOS and Google Chrome).
 - Rendered keyframes go in `assets/keyframes/SHxx.png`; see `story/rendering.md`.
 - `live-action/` is a separate storybook fantasy edition. Keep every edition playful: no suffering or captivity (see `story/story.md`). The rules about ink style do not apply there; story, timing and sound still do.
 - No dialogue. Sound and picture carry the story.
 - SH23 must match SH01 exactly so the video loops.
-- Do not reveal that Joe is inside the cage before SH18.
+- Do not reveal that Joe is inside the gazebo before SH18.
 - After editing `data/storyboard.json`, run `python3 scripts/build.py`. Do not hand-edit `index.html`, `STORYBOARD.md` or `llms-full.txt`.

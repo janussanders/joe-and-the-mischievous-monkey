@@ -14,13 +14,13 @@ This repository is a complete brief for rendering **Joe and the Mischievous Monk
 One-file version for a model context: `llms-full.txt`. It has all the text above; load the images from `assets/` as well.
 
 ## Rules
-- Files in `assets/original/` are the artist's drawings. They define the look. Do not overwrite them.
+- Files in `assets/original/` are the artist's drawings. They define the look of the characters. Do not overwrite them. Some show barred cages from an early draft: draw the Puzzle Gazebo instead.
 - Files in `assets/rough/` are machine-assembled rough boards: the artist's linework (`assets/cutouts/`) plus drawn additions. Use them for composition and continuity; the originals win on style. (`hand-and-peel.jpg` is an original drawing with a peel added.) Regenerate with `python3 scripts/draw.py` (macOS and Google Chrome).
 - Rendered keyframes go in `assets/keyframes/SHxx.png`; see `story/rendering.md`.
 - `live-action/` is a separate storybook fantasy edition. Keep every edition playful: no suffering or captivity (see `story/story.md`). The rules about ink style do not apply there; story, timing and sound still do.
 - No dialogue. Sound and picture carry the story.
 - SH23 must match SH01 exactly so the video loops.
-- Do not reveal that Joe is inside the cage before SH18.
+- Do not reveal that Joe is inside the gazebo before SH18.
 - After editing `data/storyboard.json`, run `python3 scripts/build.py`. Do not hand-edit `index.html`, `STORYBOARD.md` or `llms-full.txt`.
 
 
@@ -30,7 +30,7 @@ One-file version for a model context: `llms-full.txt`. It has all the text above
 **Logline:** A forgetful inventor and his monkey keep trading places, one banana at a time.
 
 ## Synopsis
-A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the cage. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his. Meanwhile the monkey, half Joe by now, walks away down the hall.
+A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the Puzzle Gazebo. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his. Meanwhile the monkey, half Joe by now, walks away down the hall.
 
 ## Tone
 Fantasy, humor and ease, meant to free the mind in a playful way. This is a game of keep-away between two friends, not captivity: no one suffers, is scared or is shut in for real. Applies to every edition.
@@ -50,7 +50,7 @@ Is the "Joe" of the next loop the same Joe, or the monkey who became him? The fi
 
 ## Audience knowledge
 - They should believe the first hand is the monkey's until the last shot.
-- They should not know which side of the bars is which during SH14 to SH17.
+- They should not know which side of the lattice is which during SH14 to SH17.
 - Planted clues: the old peel (SH01), matching ears (SH02), the knot (SH15).
 
 
@@ -78,7 +78,8 @@ The monkey changes in stages: glasses (SH13), spiky hair (SH15), then half Joe, 
 - **Master key:** long skeleton key, string tag reading MASTER KEY
 - **Banana:** Joe's experiment, the only color in the film
 - **Coat:** Joe's long lab coat; whoever wears it acts like Joe
-- **Lab:** barred cages, hard perspective, a wheeled cart
+- **Puzzle Gazebo:** roomy open-topped pavilion of curly lattice with cushions, lanterns and a swing; a game, never a cage
+- **Lab:** rounded doors with porthole windows, hard perspective
 
 
 <!-- file: story/rendering.md -->
@@ -120,7 +121,7 @@ Every shot has a `motion_prompt` and a `keyframe_role` in `data/storyboard.json`
 ## Checks before delivery
 - SH01 and SH23 match
 - X ears on both characters
-- Nothing in SH14 to SH17 shows who is caged
+- Nothing in SH14 to SH17 shows who is inside the gazebo
 - Total length matches `storyboard.json`
 
 
@@ -133,23 +134,23 @@ Every shot has a `motion_prompt` and a `keyframe_role` in `data/storyboard.json`
 
 ![SH01](assets/keyframes/SH01.png)
 
-- **Framing:** Extreme close-up through bars
+- **Framing:** Extreme close-up through lattice
 - **Camera:** Locked
 - **Action:** A hairy hand strains for the tagged MASTER KEY. An old, blackened banana peel lies on the floor.
-- **Sound:** Strain. The tag ticks on stone.
+- **Sound:** Strain. The tag ticks on tiles.
 - **Subtext:** Audience assumes this is the monkey. It is Joe, transformed. The old peel is from the last loop.
 - **Art:** rendered keyframe
 
 **Keyframe prompt** (references: assets/original/reach.jpg, assets/original/key.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through curly gazebo lattice. A hairy monkey-like arm strains across a tiled floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.
 ```
 
 **Motion prompt** (keyframe is the start frame, cut to 5s)
 
 ```text
-Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The hairy arm strains forward through the bars, fingers trembling, stopping just short of the key. The tag swings once. The old peel does not move.
+Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The hairy arm strains forward through the lattice, fingers trembling, stopping just short of the key. The tag swings once. The old peel does not move.
 ```
 
 ## SH02 · 0:05 · 6s · Setup
@@ -171,13 +172,19 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 ## SH03 · 0:11 · 5s · Setup
 
-![SH03](assets/original/key.jpg)
+![SH03](assets/rough/key-alone.jpg)
 
 - **Framing:** Insert, high angle
 - **Camera:** Locked
 - **Action:** Joe sets the key down, forgetting it, and leaves the banana behind.
 - **Sound:** Clink. Footsteps fade.
-- **Art:** artist original
+- **Art:** rough board built from the artist's linework
+
+**Keyframe prompt** (references: assets/original/key.jpg)
+
+```text
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a tiled floor just outside the curly gazebo lattice. A long skeleton key with a string tag reading MASTER KEY lies beside a yellow banana.
+```
 
 **Motion prompt** (keyframe is the start frame, cut to 5s)
 
@@ -199,7 +206,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 **Keyframe prompt** (references: assets/original/monkey-stand.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot inside a laboratory cage. A small monkey with hatched fur, round ears marked with an X, a stitched grin and an X patch on its chest stands upright holding a bright yellow banana, shuddering as its pupils sharpen with sudden intelligence.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot inside the Puzzle Gazebo, an open-topped pavilion of curly lattice with cushions and lanterns. A small monkey with hatched fur, round ears marked with an X, a stitched grin and an X patch on its chest stands upright holding a bright yellow banana, shuddering as its pupils sharpen with sudden intelligence.
 ```
 
 **Motion prompt** (keyframe is the start frame, cut to 8s)
@@ -229,9 +236,9 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 ![SH06](assets/rough/hand-and-peel.jpg)
 
-- **Framing:** Extreme close-up through bars
+- **Framing:** Extreme close-up through lattice
 - **Camera:** Same setup as shot 01
-- **Action:** The long arm slides between the bars and takes the key.
+- **Action:** The long arm slides between the lattice and takes the key.
 - **Sound:** Creeeak... ting!
 - **Subtext:** Only a monkey's arm fits.
 - **Art:** artist original with rough overlay
@@ -239,13 +246,13 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 **Keyframe prompt** (references: assets/original/reach.jpg, assets/original/key.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars, same setup as the opening. A hairy monkey arm reaches across a stone floor and closes its fingers around a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through curly gazebo lattice, same setup as the opening. A hairy monkey arm reaches across a tiled floor and closes its fingers around a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.
 ```
 
 **Motion prompt** (keyframe is the start frame, cut to 7s)
 
 ```text
-Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The long arm slides further between the bars, fingers close around the key and drag it back out of frame. The tag trails behind.
+Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The long arm slides further between the lattice, fingers close around the key and drag it back out of frame. The tag trails behind.
 ```
 
 ## SH07 · 0:35 · 6s · Escape
@@ -282,18 +289,24 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 ## SH09 · 0:48 · 6s · Discovery
 
-![SH09](assets/original/gone.jpg)
+![SH09](assets/rough/empty.jpg)
 
 - **Framing:** Wide
 - **Camera:** Locked
-- **Action:** Joe returns. Empty cage.
-- **Sound:** GONE!
-- **Art:** artist original
+- **Action:** Joe returns. The Puzzle Gazebo stands open and empty, the swing still moving.
+- **Sound:** Gone! (slide whistle)
+- **Art:** rough board built from the artist's linework
+
+**Keyframe prompt** (references: assets/original/joe.jpg)
+
+```text
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot of the Puzzle Gazebo, an open-topped pavilion of curly lattice with cushions, a lantern and a swing still moving. Its gate stands open and it is empty. A young inventor with tall jagged hatched hair and a long white lab coat looks on in surprise.
+```
 
 **Motion prompt** (keyframe is the start frame, cut to 6s)
 
 ```text
-Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, wide. The empty cage door swings slowly, creaks, and stops. Nothing else moves.
+Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, wide. The empty gazebo door swings slowly, creaks, and stops. Nothing else moves.
 ```
 
 ## SH10 · 0:54 · 5s · Discovery
@@ -302,7 +315,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 - **Framing:** Extreme close-up
 - **Camera:** Snap zoom
-- **Action:** His eyes go from the cage to where the key was.
+- **Action:** His eyes go from the gazebo to where the key was.
 - **Sound:** Gulp
 - **Art:** artist original
 
@@ -318,15 +331,15 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 - **Framing:** One-point perspective
 - **Camera:** Dolly forward
-- **Action:** Cage doors swing open. Joe finds the dropped key and pockets it in his coat.
-- **Sound:** Bang. Bang. Jingle.
+- **Action:** Rounded doors pop open down the hall. Joe finds the dropped key and pockets it in his coat.
+- **Sound:** Boing. Boing. Jingle.
 - **Subtext:** The key is now in the coat.
 - **Art:** rough board built from the artist's linework
 
 **Keyframe prompt** (references: assets/original/joe.jpg, assets/original/gone.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. One-point perspective down a laboratory corridor, iron cage doors swinging open. A young inventor with tall jagged hatched hair, a forehead curl, large ringed eyes, angular ears marked with an X and a long white lab coat bends down to pocket a skeleton key with a tag.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. One-point perspective down a laboratory corridor, rounded doors with porthole windows swinging open. A young inventor with tall jagged hatched hair, a forehead curl, large ringed eyes, angular ears marked with an X and a long white lab coat bends down to pocket a skeleton key with a tag.
 ```
 
 **Motion prompt** (keyframe is the start frame, cut to 7s)
@@ -389,19 +402,19 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 - **Camera:** Track with Joe
 - **Action:** A half-eaten banana. Joe follows it deeper into a dim room, key forgotten.
 - **Sound:** Floorboard squeak
-- **Subtext:** The room is the cage. Do not reveal this.
+- **Subtext:** The room is the gazebo. Do not reveal this.
 - **Art:** rough board built from the artist's linework
 
 **Keyframe prompt** (references: assets/original/joe.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Low angle tracking shot. A young inventor with tall jagged hatched hair, large ringed eyes and a striped shirt (no lab coat) walks cautiously into a dim, hatched-shadow room, following a bright yellow half-eaten banana on the floor. No cage bars visible.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Low angle tracking shot. A young inventor with tall jagged hatched hair, large ringed eyes and a striped shirt (no lab coat) walks cautiously into a dim, hatched-shadow room, following a bright yellow half-eaten banana on the floor. No gazebo lattice visible.
 ```
 
 **Motion prompt** (keyframe is the start frame, cut to 6s)
 
 ```text
-Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Low tracking shot moving with Joe. He creeps forward toward the half banana, floorboards flexing. He never looks back. Do not reveal bars or a door frame.
+Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Low tracking shot moving with Joe. He creeps forward toward the half banana, floorboards flexing. He never looks back. Do not reveal lattice or a door frame.
 ```
 
 ## SH15 · 1:27 · 5s · Trap
@@ -431,23 +444,23 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 ![SH16](assets/rough/offer.jpg)
 
-- **Framing:** Tight two-shot, bars between
+- **Framing:** Tight two-shot, lattice between
 - **Camera:** Locked; no floor, walls or door in frame
 - **Action:** The monkey, now in glasses and spiky hair, sadly offers a bundle with the tag hanging out. It surrenders! Joe reaches through.
 - **Sound:** Soft victorious violin
-- **Subtext:** Both lit alike: nobody can tell who is caged.
+- **Subtext:** Both lit alike: nobody can tell who is inside.
 - **Art:** rough board built from the artist's linework
 
 **Keyframe prompt** (references: assets/original/monkey-head.jpg, assets/original/joe-head.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Tight two-shot, vertical iron bars dividing the center of the frame and running off the top and bottom. Plain cream paper background, no floor, walls or doors, both figures lit identically. On one side a sad monkey with tall jagged hatched hair, round eyeglasses and a white lab coat offers a small cloth bundle with a paper tag hanging out; on the other a young inventor with tall jagged hair and X-marked angular ears reaches through the bars to take it.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Tight two-shot, vertical a curly lattice post dividing the center of the frame and running off the top and bottom. Plain cream paper background, no floor, walls or doors, both figures lit identically. On one side a sad monkey with tall jagged hatched hair, round eyeglasses and a white lab coat offers a small cloth bundle with a paper tag hanging out; on the other a young inventor with tall jagged hair and X-marked angular ears reaches through the lattice to take it.
 ```
 
 **Motion prompt** (keyframe is the start frame, cut to 7s)
 
 ```text
-Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera completely locked. The monkey droops and slowly offers the bundle. Joe reaches between the bars and takes it, smiling. Do not move the camera or reveal any floor, wall or door.
+Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera completely locked. The monkey droops and slowly offers the bundle. Joe reaches between the lattice and takes it, smiling. Do not move the camera or reveal any floor, wall or door.
 ```
 
 ## SH17 · 1:39 · 5s · Trap
@@ -478,21 +491,21 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 - **Framing:** Wide
 - **Camera:** Fast pull back
-- **Action:** Joe is inside the cage. The monkey has the real key.
-- **Sound:** CLANG!
+- **Action:** Joe is the one inside the gazebo, and the monkey has the real key. Both crack up.
+- **Sound:** Ding! and giggles
 - **Subtext:** The twist.
 - **Art:** rough board built from the artist's linework
 
 **Keyframe prompt** (references: assets/original/gone.jpg, assets/original/joe.jpg, assets/original/monkey-stand.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot of the laboratory. The young inventor in a striped shirt is locked inside an iron bar cage holding half a yellow banana, while outside the cage the monkey, in a white lab coat, round eyeglasses and tall jagged hatched hair, holds up the real skeleton key.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot of the laboratory. The young inventor in a striped shirt is locked inside the Puzzle Gazebo of curly lattice holding half a yellow banana, while outside the gazebo the monkey, in a white lab coat, round eyeglasses and tall jagged hatched hair, holds up the real skeleton key.
 ```
 
 **Motion prompt** (keyframe is the end frame, cut to 5s)
 
 ```text
-Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Fast pull back from a tight view of Joe's face to this wide frame, revealing that he is the one inside the cage. The door slams shut and the bars rattle.
+Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Fast pull back from a tight view of Joe's face to this wide frame, revealing that he is the one inside the gazebo. The door slams shut and the lattice rattle.
 ```
 
 ## SH19 · 1:49 · 7s · Reveal
@@ -509,7 +522,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 **Keyframe prompt** (references: assets/original/key.jpg, assets/original/monkey-stand.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a stone floor just outside iron cage bars. A furry monkey hand sets down a long skeleton key with a string tag reading MASTER KEY just out of reach, as the hem of a white lab coat strolls away.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a tiled floor just outside curly gazebo lattice. A furry monkey hand sets down a long skeleton key with a string tag reading MASTER KEY just out of reach, as the hem of a white lab coat strolls away.
 ```
 
 **Motion prompt** (keyframe is the start frame, cut to 7s)
@@ -532,7 +545,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 **Keyframe prompt** (references: assets/original/joe.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from inside an iron bar cage. A young inventor with tall jagged hatched hair and X-marked angular ears looks down in realization at his short human arm, the skeleton key lying just out of reach outside the bars, a bright yellow half-eaten banana in his other hand.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from inside the Puzzle Gazebo of curly lattice. A young inventor with tall jagged hatched hair and X-marked angular ears looks down in realization at his short human arm, the skeleton key lying just out of reach outside the lattice, a bright yellow half-eaten banana in his other hand.
 ```
 
 **Motion prompt** (keyframe is the start frame, cut to 7s)
@@ -555,7 +568,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 **Keyframe prompt** (references: assets/original/joe-head.jpg, assets/original/reach.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up inside a cage. A young inventor with tall jagged hatched hair and ringed eyes takes a bite of a bright yellow banana as coarse dark fur begins sprouting along his forearm.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up inside the Puzzle Gazebo. A young inventor with tall jagged hatched hair and ringed eyes takes a bite of a bright yellow banana as coarse dark fur begins sprouting along his forearm.
 ```
 
 **Motion prompt** (keyframe is the start frame, cut to 6s)
@@ -591,23 +604,23 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
 
 ![SH23](assets/keyframes/SH01.png)
 
-- **Framing:** Extreme close-up through bars
+- **Framing:** Extreme close-up through lattice
 - **Camera:** Identical to shot 01
 - **Action:** The hairy hand strains for the key. The old peel lies beside it.
-- **Sound:** Strain. The tag ticks on stone.
+- **Sound:** Strain. The tag ticks on tiles.
 - **Subtext:** The hand is Joe's. Cut to shot 01 with no visible seam.
 - **Art:** rendered keyframe
 
 **Keyframe prompt** (references: assets/original/reach.jpg, assets/original/key.jpg)
 
 ```text
-Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.
+Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through curly gazebo lattice. A hairy monkey-like arm strains across a tiled floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.
 ```
 
 **Motion prompt** (keyframe is the end frame, cut to 5s)
 
 ```text
-Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. Joe's newly hairy arm enters between the bars and reaches toward the key, settling exactly into the pose of this frame and holding for the last few frames.
+Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. Joe's newly hairy arm enters between the lattice and reaches toward the key, settling exactly into the pose of this frame and holding for the last few frames.
 ```
 
 
@@ -635,7 +648,8 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
   "banana": "Joe's experiment; gives whoever eats it the other's gift",
   "coat": "Joe's long lab coat",
   "old_peel": "Blackened peel on the floor, left from the previous loop",
-  "glasses": "Joe's spare round spectacles, kept in the coat pocket"
+  "glasses": "Joe's spare round spectacles, kept in the coat pocket",
+  "puzzle_gazebo": "Roomy open-topped pavilion of curly lattice with cushions, lanterns and a swing. A game, not a cage."
  },
  "shots": [
   {
@@ -643,10 +657,10 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "act": "Cold open",
    "start_s": 0,
    "duration_s": 5,
-   "framing": "Extreme close-up through bars",
+   "framing": "Extreme close-up through lattice",
    "camera": "Locked",
    "action": "A hairy hand strains for the tagged MASTER KEY. An old, blackened banana peel lies on the floor.",
-   "sound": "Strain. The tag ticks on stone.",
+   "sound": "Strain. The tag ticks on tiles.",
    "subtext": "Audience assumes this is the monkey. It is Joe, transformed. The old peel is from the last loop.",
    "art": "assets/rough/hand-and-peel.jpg",
    "art_status": "artist original with rough overlay",
@@ -654,9 +668,9 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
     "assets/original/reach.jpg",
     "assets/original/key.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through curly gazebo lattice. A hairy monkey-like arm strains across a tiled floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
    "keyframe_role": "start",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The hairy arm strains forward through the bars, fingers trembling, stopping just short of the key. The tag swings once. The old peel does not move."
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The hairy arm strains forward through the lattice, fingers trembling, stopping just short of the key. The tag swings once. The old peel does not move."
   },
   {
    "id": "SH02",
@@ -683,10 +697,14 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "action": "Joe sets the key down, forgetting it, and leaves the banana behind.",
    "sound": "Clink. Footsteps fade.",
    "subtext": "",
-   "art": "assets/original/key.jpg",
-   "art_status": "artist original",
+   "art": "assets/rough/key-alone.jpg",
+   "art_status": "rough board built from the artist's linework",
    "keyframe_role": "start",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, high angle. The key settles on the floor and the tag flutters to rest. Joe's shadow slides out of frame."
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, high angle. The key settles on the floor and the tag flutters to rest. Joe's shadow slides out of frame.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a tiled floor just outside the curly gazebo lattice. A long skeleton key with a string tag reading MASTER KEY lies beside a yellow banana.",
+   "references": [
+    "assets/original/key.jpg"
+   ]
   },
   {
    "id": "SH04",
@@ -703,7 +721,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "references": [
     "assets/original/monkey-stand.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot inside a laboratory cage. A small monkey with hatched fur, round ears marked with an X, a stitched grin and an X patch on its chest stands upright holding a bright yellow banana, shuddering as its pupils sharpen with sudden intelligence.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot inside the Puzzle Gazebo, an open-topped pavilion of curly lattice with cushions and lanterns. A small monkey with hatched fur, round ears marked with an X, a stitched grin and an X patch on its chest stands upright holding a bright yellow banana, shuddering as its pupils sharpen with sudden intelligence.",
    "keyframe_role": "start",
    "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The monkey bites the banana, freezes, shudders from tail to hair tuft, then slowly straightens upright. Its pupils shrink and sharpen. A slight frame shake at the change."
   },
@@ -727,9 +745,9 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "act": "Escape",
    "start_s": 28,
    "duration_s": 7,
-   "framing": "Extreme close-up through bars",
+   "framing": "Extreme close-up through lattice",
    "camera": "Same setup as shot 01",
-   "action": "The long arm slides between the bars and takes the key.",
+   "action": "The long arm slides between the lattice and takes the key.",
    "sound": "Creeeak... ting!",
    "subtext": "Only a monkey's arm fits.",
    "art": "assets/rough/hand-and-peel.jpg",
@@ -738,9 +756,9 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
     "assets/original/reach.jpg",
     "assets/original/key.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars, same setup as the opening. A hairy monkey arm reaches across a stone floor and closes its fingers around a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through curly gazebo lattice, same setup as the opening. A hairy monkey arm reaches across a tiled floor and closes its fingers around a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
    "keyframe_role": "start",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The long arm slides further between the bars, fingers close around the key and drag it back out of frame. The tag trails behind."
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The long arm slides further between the lattice, fingers close around the key and drag it back out of frame. The tag trails behind."
   },
   {
    "id": "SH07",
@@ -779,13 +797,17 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "duration_s": 6,
    "framing": "Wide",
    "camera": "Locked",
-   "action": "Joe returns. Empty cage.",
-   "sound": "GONE!",
+   "action": "Joe returns. The Puzzle Gazebo stands open and empty, the swing still moving.",
+   "sound": "Gone! (slide whistle)",
    "subtext": "",
-   "art": "assets/original/gone.jpg",
-   "art_status": "artist original",
+   "art": "assets/rough/empty.jpg",
+   "art_status": "rough board built from the artist's linework",
    "keyframe_role": "start",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, wide. The empty cage door swings slowly, creaks, and stops. Nothing else moves."
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, wide. The empty gazebo door swings slowly, creaks, and stops. Nothing else moves.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot of the Puzzle Gazebo, an open-topped pavilion of curly lattice with cushions, a lantern and a swing still moving. Its gate stands open and it is empty. A young inventor with tall jagged hatched hair and a long white lab coat looks on in surprise.",
+   "references": [
+    "assets/original/joe.jpg"
+   ]
   },
   {
    "id": "SH10",
@@ -794,7 +816,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "duration_s": 5,
    "framing": "Extreme close-up",
    "camera": "Snap zoom",
-   "action": "His eyes go from the cage to where the key was.",
+   "action": "His eyes go from the gazebo to where the key was.",
    "sound": "Gulp",
    "subtext": "",
    "art": "assets/original/joe-head.jpg",
@@ -809,8 +831,8 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "duration_s": 7,
    "framing": "One-point perspective",
    "camera": "Dolly forward",
-   "action": "Cage doors swing open. Joe finds the dropped key and pockets it in his coat.",
-   "sound": "Bang. Bang. Jingle.",
+   "action": "Rounded doors pop open down the hall. Joe finds the dropped key and pockets it in his coat.",
+   "sound": "Boing. Boing. Jingle.",
    "subtext": "The key is now in the coat.",
    "art": "assets/rough/corridor.jpg",
    "art_status": "rough board built from the artist's linework",
@@ -818,7 +840,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
     "assets/original/joe.jpg",
     "assets/original/gone.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. One-point perspective down a laboratory corridor, iron cage doors swinging open. A young inventor with tall jagged hatched hair, a forehead curl, large ringed eyes, angular ears marked with an X and a long white lab coat bends down to pocket a skeleton key with a tag.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. One-point perspective down a laboratory corridor, rounded doors with porthole windows swinging open. A young inventor with tall jagged hatched hair, a forehead curl, large ringed eyes, angular ears marked with an X and a long white lab coat bends down to pocket a skeleton key with a tag.",
    "keyframe_role": "start",
    "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow dolly forward down the corridor. Cage doors bang open one after another toward the camera. Joe stoops, picks up the key and slips it into his coat pocket."
   },
@@ -870,15 +892,15 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "camera": "Track with Joe",
    "action": "A half-eaten banana. Joe follows it deeper into a dim room, key forgotten.",
    "sound": "Floorboard squeak",
-   "subtext": "The room is the cage. Do not reveal this.",
+   "subtext": "The room is the gazebo. Do not reveal this.",
    "art": "assets/rough/lure.jpg",
    "art_status": "rough board built from the artist's linework",
    "references": [
     "assets/original/joe.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Low angle tracking shot. A young inventor with tall jagged hatched hair, large ringed eyes and a striped shirt (no lab coat) walks cautiously into a dim, hatched-shadow room, following a bright yellow half-eaten banana on the floor. No cage bars visible.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Low angle tracking shot. A young inventor with tall jagged hatched hair, large ringed eyes and a striped shirt (no lab coat) walks cautiously into a dim, hatched-shadow room, following a bright yellow half-eaten banana on the floor. No gazebo lattice visible.",
    "keyframe_role": "start",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Low tracking shot moving with Joe. He creeps forward toward the half banana, floorboards flexing. He never looks back. Do not reveal bars or a door frame."
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Low tracking shot moving with Joe. He creeps forward toward the half banana, floorboards flexing. He never looks back. Do not reveal lattice or a door frame."
   },
   {
    "id": "SH15",
@@ -904,20 +926,20 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "act": "Trap",
    "start_s": 92,
    "duration_s": 7,
-   "framing": "Tight two-shot, bars between",
+   "framing": "Tight two-shot, lattice between",
    "camera": "Locked; no floor, walls or door in frame",
    "action": "The monkey, now in glasses and spiky hair, sadly offers a bundle with the tag hanging out. It surrenders! Joe reaches through.",
    "sound": "Soft victorious violin",
-   "subtext": "Both lit alike: nobody can tell who is caged.",
+   "subtext": "Both lit alike: nobody can tell who is inside.",
    "art": "assets/rough/offer.jpg",
    "art_status": "rough board built from the artist's linework",
    "references": [
     "assets/original/monkey-head.jpg",
     "assets/original/joe-head.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Tight two-shot, vertical iron bars dividing the center of the frame and running off the top and bottom. Plain cream paper background, no floor, walls or doors, both figures lit identically. On one side a sad monkey with tall jagged hatched hair, round eyeglasses and a white lab coat offers a small cloth bundle with a paper tag hanging out; on the other a young inventor with tall jagged hair and X-marked angular ears reaches through the bars to take it.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Tight two-shot, vertical a curly lattice post dividing the center of the frame and running off the top and bottom. Plain cream paper background, no floor, walls or doors, both figures lit identically. On one side a sad monkey with tall jagged hatched hair, round eyeglasses and a white lab coat offers a small cloth bundle with a paper tag hanging out; on the other a young inventor with tall jagged hair and X-marked angular ears reaches through the lattice to take it.",
    "keyframe_role": "start",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera completely locked. The monkey droops and slowly offers the bundle. Joe reaches between the bars and takes it, smiling. Do not move the camera or reveal any floor, wall or door."
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera completely locked. The monkey droops and slowly offers the bundle. Joe reaches between the lattice and takes it, smiling. Do not move the camera or reveal any floor, wall or door."
   },
   {
    "id": "SH17",
@@ -945,8 +967,8 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "duration_s": 5,
    "framing": "Wide",
    "camera": "Fast pull back",
-   "action": "Joe is inside the cage. The monkey has the real key.",
-   "sound": "CLANG!",
+   "action": "Joe is the one inside the gazebo, and the monkey has the real key. Both crack up.",
+   "sound": "Ding! and giggles",
    "subtext": "The twist.",
    "art": "assets/rough/pull-back.jpg",
    "art_status": "rough board built from the artist's linework",
@@ -955,9 +977,9 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
     "assets/original/joe.jpg",
     "assets/original/monkey-stand.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot of the laboratory. The young inventor in a striped shirt is locked inside an iron bar cage holding half a yellow banana, while outside the cage the monkey, in a white lab coat, round eyeglasses and tall jagged hatched hair, holds up the real skeleton key.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Wide shot of the laboratory. The young inventor in a striped shirt is locked inside the Puzzle Gazebo of curly lattice holding half a yellow banana, while outside the gazebo the monkey, in a white lab coat, round eyeglasses and tall jagged hatched hair, holds up the real skeleton key.",
    "keyframe_role": "end",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Fast pull back from a tight view of Joe's face to this wide frame, revealing that he is the one inside the cage. The door slams shut and the bars rattle."
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Fast pull back from a tight view of Joe's face to this wide frame, revealing that he is the one inside the gazebo. The door slams shut and the lattice rattle."
   },
   {
    "id": "SH19",
@@ -975,7 +997,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
     "assets/original/key.jpg",
     "assets/original/monkey-stand.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a stone floor just outside iron cage bars. A furry monkey hand sets down a long skeleton key with a string tag reading MASTER KEY just out of reach, as the hem of a white lab coat strolls away.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a tiled floor just outside curly gazebo lattice. A furry monkey hand sets down a long skeleton key with a string tag reading MASTER KEY just out of reach, as the hem of a white lab coat strolls away.",
    "keyframe_role": "start",
    "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, high angle. The monkey's hand finishes tying the tag, places the key down with care, nudges it one inch further away, and withdraws. The coat hem walks off."
   },
@@ -994,7 +1016,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "references": [
     "assets/original/joe.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from inside an iron bar cage. A young inventor with tall jagged hatched hair and X-marked angular ears looks down in realization at his short human arm, the skeleton key lying just out of reach outside the bars, a bright yellow half-eaten banana in his other hand.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Medium shot from inside the Puzzle Gazebo of curly lattice. A young inventor with tall jagged hatched hair and X-marked angular ears looks down in realization at his short human arm, the skeleton key lying just out of reach outside the lattice, a bright yellow half-eaten banana in his other hand.",
    "keyframe_role": "start",
    "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow push in. Joe looks at the key, then at his own arm, then at the banana. A long pause between each look. One drip falls."
   },
@@ -1014,7 +1036,7 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
     "assets/original/joe-head.jpg",
     "assets/original/reach.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up inside a cage. A young inventor with tall jagged hatched hair and ringed eyes takes a bite of a bright yellow banana as coarse dark fur begins sprouting along his forearm.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Close-up inside the Puzzle Gazebo. A young inventor with tall jagged hatched hair and ringed eyes takes a bite of a bright yellow banana as coarse dark fur begins sprouting along his forearm.",
    "keyframe_role": "start",
    "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, close-up. Joe bites and chews. Dark hatched fur spreads up his forearm stroke by stroke and the arm lengthens slightly."
   },
@@ -1043,10 +1065,10 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
    "act": "Loop",
    "start_s": 137,
    "duration_s": 5,
-   "framing": "Extreme close-up through bars",
+   "framing": "Extreme close-up through lattice",
    "camera": "Identical to shot 01",
    "action": "The hairy hand strains for the key. The old peel lies beside it.",
-   "sound": "Strain. The tag ticks on stone.",
+   "sound": "Strain. The tag ticks on tiles.",
    "subtext": "The hand is Joe's. Cut to shot 01 with no visible seam.",
    "art": "assets/rough/hand-and-peel.jpg",
    "art_status": "artist original with rough overlay",
@@ -1054,9 +1076,9 @@ Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact 
     "assets/original/reach.jpg",
     "assets/original/key.jpg"
    ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through vertical iron cage bars. A hairy monkey-like arm strains across a stone floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through curly gazebo lattice. A hairy monkey-like arm strains across a tiled floor toward a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
    "keyframe_role": "end",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. Joe's newly hairy arm enters between the bars and reaches toward the key, settling exactly into the pose of this frame and holding for the last few frames."
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. Joe's newly hairy arm enters between the lattice and reaches toward the key, settling exactly into the pose of this frame and holding for the last few frames."
   }
  ],
  "style_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3",

@@ -1,6 +1,6 @@
 # Joe and the Mischievous Monkey
 
-A looping, wordless cartoon about a key, a banana and who is really in the cage. Created and drawn by Janus Sanders.
+A looping, wordless cartoon about a key, a banana and who ends up inside the Puzzle Gazebo. Created and drawn by Janus Sanders.
 
 **[Watch the animatic and storyboard](https://janussanders.github.io/joe-and-the-mischievous-monkey/)**
 

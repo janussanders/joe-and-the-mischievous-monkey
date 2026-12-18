@@ -5,16 +5,12 @@ import base64, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from draw import *
 
-reach = base64.b64encode((R/"assets/cutouts/reach.png").read_bytes()).decode()
-
 def sh01():
-    return f'<image href="data:image/png;base64,{reach}" x="14" y="10" width="772" height="580" preserveAspectRatio="none"/>' \
-        + f'<path d="M393,499 L445,503 L444,553 L392,547 Z" fill="{PAPER}"/>' \
-        + text(414,551,"MASTER",12,-86) + text(434,544,"KEY",15,-86) + peel(150,450,1.2)
+    return opening() + peel(150,450,1.2)
 
 def sh04():
-    g = bars(30,-10,780,505,gap=105) + line([(-10,505),(810,505)],6) + hatch([(0,508),(800,508),(800,600),(0,600)],24,2.5,.8)
-    g += monkey(385,35,540) + banana(628,385,1.25,-65)
+    g = lantern(110,0) + lantern(700,0) + bars(40,70,770,505,gap=145) + line([(-10,505),(810,505)],6) + hatch([(0,508),(800,508),(800,600),(0,600)],24,2.5,.8)
+    g += cushion(150,540) + cushion(660,548,.8) + monkey(385,35,540) + banana(628,385,1.25,-65)
     # sharper pupils and the shudder
     g += oval(384,160,5,5,4,INK) + oval(421,159,5,5,4,INK)
     for x, d in ((195,-1),(590,1)):

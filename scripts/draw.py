@@ -111,14 +111,39 @@ def hand(x, y, s=1, hairy=0):
         g += line([(a,b+a*0),(a-7,b+(-13 if b==0 else 13))], 2.5, j=1)
     return f'<g transform="translate({x},{y}) scale({s})">{g}</g>'
 
+def curl(x, y, r=16, d=1, w=4):
+    return line([(x + d*(r - a*r/13)*math.cos(a*.6), y + (r - a*r/13)*math.sin(a*.6)) for a in range(12)], w, j=.7)
+
 def bars(x0, y0, x1, y1, gap=62):
-    g, x = "", x0
-    while x <= x1:
-        g += line([(x,y0),(x,y1)],7) + line([(x+10,y0),(x+10,y1)],3); x += gap
+    """the Puzzle Gazebo: wide, curly, open-topped lattice"""
+    g, x, posts = "", x0, []
+    gap = max(gap, 78)
+    while x <= x1 + 1:
+        posts.append(x); x += gap
+    top = max(y0, 26)
+    for x in posts:
+        g += line([(x + 7*math.sin(k*1.7), y0 + (y1-y0)*k/8) if y0 < 0 else (x + 7*math.sin(k*1.7), top + (y1-top)*k/8) for k in range(9)], 6, j=.8)
+        if y0 >= 0: g += oval(x, top-10, 9, 9, 4, PAPER)
+        g += curl(x+14, top + (y1-top)*.3, 14, 1) + curl(x-14, top + (y1-top)*.68, 14, -1)
+    for a, b in zip(posts, posts[1:]):
+        if y0 >= 0:
+            g += line([(a + (b-a)*k/6, top - 4 + 26*math.sin(math.pi*k/6)) for k in range(7)], 4, j=.8)
     return g
+
+def lantern(x, y):
+    return line([(x,0),(x,y)],3) + oval(x,y+26,22,27,4,PAPER) + line([(x-12,y+1),(x+12,y+1)],6) + line([(x-10,y+52),(x+10,y+52)],6) + line([(x,y+52),(x,y+68)],3)
+
+def cushion(x, y, s=1):
+    g = line([(-60,0),(-40,-20),(0,-16),(40,-20),(60,0),(40,18),(0,14),(-40,18)],4,PAPER,True) + oval(0,-1,5,4,3,INK)
+    return f'<g transform="translate({x},{y}) scale({s})">{g}</g>'
 
 def floor(y=540):
     return line([(-10,y),(810,y)],5) + hatch([(0,y+2),(800,y+2),(800,y+22),(0,y+22)], 22, 2.5, 1)
+
+def arch(a, b, ya, yb, ha, hb):
+    """a rounded door on a slanted wall: floor points (a,ya),(b,yb), heights ha, hb"""
+    top = [(a+(b-a)*k/8, (ya-ha)+((yb-hb)-(ya-ha))*k/8 - 34*math.sin(math.pi*k/8)) for k in range(9)]
+    return line([(a,ya)]+top+[(b,yb)], 5, PAPER)
 
 def hall():
     g = line([(0,20),(300,190),(500,190),(800,20)],5) + line([(0,590),(300,400),(500,400),(800,590)],5)
@@ -126,11 +151,12 @@ def hall():
     for a, b in ((40,130),(175,245)):
         for m in (False, True):
             X = (lambda v: 800-v) if m else (lambda v: v)
-            top = lambda v: 20+v*170/300
             bot = lambda v: 590-v*190/300
-            win = [(X(a),top(a)+55),(X(b),top(b)+45),(X(b),(top(b)+bot(b))/2),(X(a),(top(a)+bot(a))/2)]
-            g += line([(X(a),bot(a)),(X(a),top(a)+40),(X(b),top(b)+30),(X(b),bot(b))],4)
-            g += hatch(win, 12, 2, 1.6) + line(win,4,close=True) + line([(X((a+b)/2),win[0][1]-4),(X((a+b)/2),win[2][1]+4)],5)
+            h = lambda v: 330-v*.75
+            g += arch(X(a), X(b), bot(a), bot(b), h(a), h(b))
+            cx, cy = (a+b)/2, bot((a+b)/2) - h((a+b)/2)*.7
+            g += oval(X(cx), cy, (b-a)*.24, (b-a)*.3, 4) + line([(X(cx),cy-(b-a)*.3),(X(cx),cy+(b-a)*.3)],3)
+            g += oval(X(a+(b-a)*.78), bot(a+(b-a)*.78)-h(a)*.35, 5, 6, 3, INK)
     return g
 
 def door(x, y, w, h):
@@ -139,19 +165,37 @@ def door(x, y, w, h):
 def whoosh(*p):
     return "".join(line([(x,y),(x+dx,y+dy)],4) for x,y,dx,dy in p)
 
+def opening():
+    b = base64.b64encode((R/"assets/cutouts/reach.png").read_bytes()).decode()
+    hand_shape = "188,118 255,128 305,165 352,205 395,212 440,228 486,248 490,292 470,305 475,324 420,328 398,305 388,318 345,322 322,300 300,272 268,248 225,212 198,168"
+    lower = "0,600 0,430 230,350 440,324 800,324 800,600"
+    _clip[0] += 1; i = f"o{_clip[0]}"
+    return (bars(30,-10,430,375,gap=130) + line([(-10,400),(150,372),(430,345)],5) + lantern(610,0) + cushion(120,335,.8)
+        + f'<polygon points="{hand_shape}" fill="{PAPER}"/>'
+        + f'<clipPath id="{i}"><polygon points="{hand_shape}"/><polygon points="{lower}"/></clipPath>'
+        + f'<g clip-path="url(#{i})"><image href="data:image/png;base64,{b}" x="14" y="10" width="772" height="580" preserveAspectRatio="none"/></g>'
+        + f'<path d="M393,499 L445,503 L444,553 L392,547 Z" fill="{PAPER}"/>'
+        + text(414,551,"MASTER",12,-86) + text(434,544,"KEY",15,-86))
+
 def scene(name):
     if name == "hand-and-peel":
-        b = base64.b64encode((R/"assets/original/reach.jpg").read_bytes()).decode()
-        return f'<image href="data:image/jpeg;base64,{b}" width="800" height="600" preserveAspectRatio="xMidYMid slice"/>' + peel(150,455,1.1)
+        return opening() + peel(150,455,1.1)
+    if name == "key-alone":
+        return bars(30,-10,200,250) + line([(-10,262),(250,250),(800,330)],5) + cut("key",440,250,240,rot=-4) + banana(640,480,1.1,-15) + lantern(690,0)
+    if name == "empty":
+        g = floor() + bars(60,70,240,540) + bars(580,70,740,540)
+        g += line([(300,0),(318,330)],3) + line([(430,0),(448,330)],3) + line([(312,330),(456,330)],9) + cushion(380,525) + lantern(530,0)
+        g += line([(580,90),(520,130),(505,520),(580,540)],6) + curl(540,260,18,-1) + curl(540,400,18,-1)
+        return g + cut("joe",165,200,340) + whoosh((290,300,-30,10),(470,340,30,-8)) + text(330,110,"gone!",52)
     if name == "eat":
         return (floor() + monkey(400,70,480) + banana(455,250,1.3,-20) + whoosh((230,120,-50,-40),(580,110,55,-45),(215,230,-70,0),(600,240,70,5))
                 + text(60,90,"crunch!",42) + text(590,370,"hmmmm...",32))
     if name == "corridor":
         g = hall()
         for x, f in ((90,1), (710,-1)):
-            d = [(x,110),(x+85*f,165),(x+85*f,445),(x,545)]
-            g += line(d,6,PAPER,True) + "".join(line([(x+i*f,120+i*.7),(x+i*f,535-i*1.15)],4) for i in (22,44,66))
-        return g + cut("joe",400,245,240) + cut("key",430,490,75,rot=-8) + text(330,80,"BANG!",54) + text(250,565,"...jingle",30)
+            d = [(x,150),(x+30*f,118),(x+62*f,128),(x+85*f,185),(x+85*f,445),(x,545)]
+            g += line(d,6,PAPER,True) + oval(x+44*f,240,24,32,4) + line([(x+44*f,208),(x+44*f,272)],3) + oval(x+68*f,335,6,7,3,INK)
+        return g + cut("joe",400,245,240) + cut("key",430,490,75,rot=-8) + text(330,80,"boing!",54) + text(250,565,"...jingle",30)
     if name == "coat-hook":
         coat = [(150,160),(190,150),(230,160),(270,260),(240,275),(225,235),(250,430),(130,430),(155,235),(135,275),(105,260)]
         g = floor() + door(520,90,210,450) + line([(160,135),(225,135),(225,152)],8)
@@ -183,15 +227,15 @@ def scene(name):
         g += line([(250,330),(330,420),(470,430),(560,320),(470,370),(330,365)],5,PAPER,True)
         return g + banana(405,300,2.4) + line([(400,345),(420,440),(470,470)],3) + tag(470,460,1.3) + text(60,90,"...?",70)
     if name == "pull-back":
-        return (floor() + cut("joe",230,170,370) + banana(300,385,.8,30) + bars(60,40,420,540,gap=60) + line([(50,40),(440,40)],12)
-                + monkey(610,190,360,coat=True,trait=2) + cut("key",720,330,80,rot=20) + text(440,110,"CLANG!",70,-8))
+        return (floor() + cut("joe",230,170,370) + banana(300,385,.8,30) + bars(60,40,420,540,gap=60) + lantern(520,0) + cushion(130,525) + cushion(360,532,.8)
+                + monkey(610,190,360,coat=True,trait=2) + cut("key",720,330,80,rot=20) + text(440,110,"DING!",70,-8))
     if name == "key-down":
         g = bars(20,-10,290,400,gap=54) + line([(-10,400),(320,400),(810,600)],5)
         g += line([(170,285),(300,330),(365,362)],5) + line([(160,330),(280,375),(352,395)],5) + hand(365,362,1.2)
         return g + cut("key",590,335,190,rot=-6) + peel(105,500,1) + text(430,110,"clink.",44)
     if name == "dilemma":
         g = floor() + shirt_joe(250,110,420,arm=[(34,56),(56,62)]) + hand(480,370,1) + bars(400,-10,470,610,gap=60)
-        g += cut("key",660,455,110) + banana(130,520,1.1,10)
+        g += cut("key",660,455,110) + cushion(110,530) + lantern(700,0) + banana(130,520,1.1,10)
         return g + text(560,330,"so close...",34)
     if name == "bite":
         g = cut("jhead",330,40,430) + banana(400,395,2,-25)
@@ -239,7 +283,7 @@ def render(svg, out, scale):
 def page(body):
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">{grid()}{body}</svg>'
 
-NAMES = "hand-and-peel eat corridor coat-hook coat-on lure tie offer unwrap pull-back key-down dilemma bite walk-away".split()
+NAMES = "hand-and-peel eat corridor coat-hook coat-on lure tie offer unwrap pull-back key-down dilemma bite walk-away key-alone empty".split()
 if __name__ == "__main__":
     for n in NAMES:
         rnd.seed(n)

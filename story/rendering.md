@@ -36,5 +36,5 @@ Every shot has a `motion_prompt` and a `keyframe_role` in `data/storyboard.json`
 ## Checks before delivery
 - SH01 and SH23 match
 - X ears on both characters
-- Nothing in SH14 to SH17 shows who is caged
+- Nothing in SH14 to SH17 shows who is inside the gazebo
 - Total length matches `storyboard.json`

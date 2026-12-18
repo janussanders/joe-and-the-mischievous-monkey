@@ -21,4 +21,5 @@ The monkey changes in stages: glasses (SH13), spiky hair (SH15), then half Joe, 
 - **Master key:** long skeleton key, string tag reading MASTER KEY
 - **Banana:** Joe's experiment, the only color in the film
 - **Coat:** Joe's long lab coat; whoever wears it acts like Joe
-- **Lab:** barred cages, hard perspective, a wheeled cart
+- **Puzzle Gazebo:** roomy open-topped pavilion of curly lattice with cushions, lanterns and a swing; a game, never a cage
+- **Lab:** rounded doors with porthole windows, hard perspective

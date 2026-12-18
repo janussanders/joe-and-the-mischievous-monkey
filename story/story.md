@@ -3,7 +3,7 @@
 **Logline:** A forgetful inventor and his monkey keep trading places, one banana at a time.
 
 ## Synopsis
-A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the cage. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his. Meanwhile the monkey, half Joe by now, walks away down the hall.
+A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the Puzzle Gazebo. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his. Meanwhile the monkey, half Joe by now, walks away down the hall.
 
 ## Tone
 Fantasy, humor and ease, meant to free the mind in a playful way. This is a game of keep-away between two friends, not captivity: no one suffers, is scared or is shut in for real. Applies to every edition.
@@ -23,5 +23,5 @@ Is the "Joe" of the next loop the same Joe, or the monkey who became him? The fi
 
 ## Audience knowledge
 - They should believe the first hand is the monkey's until the last shot.
-- They should not know which side of the bars is which during SH14 to SH17.
+- They should not know which side of the lattice is which during SH14 to SH17.
 - Planted clues: the old peel (SH01), matching ears (SH02), the knot (SH15).
