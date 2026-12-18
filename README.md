@@ -20,6 +20,11 @@ This is a humorous take on the theory of evolution, told with no words. A monkey
 
 Agents working in a clone should start with [AGENTS.md](AGENTS.md).
 
+## License
+- **Story, drawings, stills, storyboard and text:** [Creative Commons Attribution 4.0 (CC BY 4.0)](LICENSE). Use, remix, adapt and sell them, for any purpose, as long as you credit **Janus Hughes** and say if you changed anything. Suggested credit: "Joe and the Mischievous Monkey by Janus Hughes, https://github.com/janussanders/joe-and-the-mischievous-monkey, CC BY 4.0".
+- **Code (`play/`, `scripts/`, `live-action/style.py`):** [MIT](LICENSE-CODE). Keep the copyright notice.
+- **A note on AI-made pieces:** the artist's own drawings in `assets/original/` are hand-drawn. The animation stills and the two video tests were made with AI image and video tools (Gemini, Qwen, Higgsfield) from those drawings and the artist's direction. Whether copyright covers AI outputs themselves is unsettled in many countries, so the license applies to whatever rights Janus Hughes holds in them, including the drawings, story, selection and arrangement.
+
 ## How long this took
 From the first sketchbook session (Dec 16, 2026, 1:01 pm Hawaii time) to the final published page (Dec 18, 2026, about 10:45 am), the project took about 46 hours of elapsed time over three days. That clock includes breaks and waiting, and it covers the story, storyboard, ink and classic animation editions, 23 rendered stills, two animation tests, the platformer prototype, the PDF and this site.
 
