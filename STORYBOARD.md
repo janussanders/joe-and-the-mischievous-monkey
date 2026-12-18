@@ -217,7 +217,7 @@ Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for s
 **Motion prompt** (keyframe is the start frame, cut to 7s)
 
 ```text
-Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow dolly forward down the corridor. Cage doors bang open one after another toward the camera. Joe stoops, picks up the key and slips it into his coat pocket.
+Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow dolly forward down the corridor. Rounded doors pop open one after another toward the camera. Joe stoops, picks up the key and slips it into his coat pocket.
 ```
 
 ## SH12 · 1:06 · 6s · Coat
