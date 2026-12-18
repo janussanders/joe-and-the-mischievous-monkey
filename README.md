@@ -26,7 +26,7 @@ Agents working in a clone should start with [AGENTS.md](AGENTS.md).
 - **A note on AI-made pieces:** the artist's own drawings in `assets/original/` are hand-drawn. The animation stills and the two video tests were made with AI image and video tools (Gemini, Qwen, Higgsfield) from those drawings and the artist's direction. Whether copyright covers AI outputs themselves is unsettled in many countries, so the license applies to whatever rights Janus Hughes holds in them, including the drawings, story, selection and arrangement.
 
 ## How long this took
-From the first sketchbook session (Dec 16, 2026, 1:01 pm Hawaii time) to the final published page (Dec 18, 2026, about 10:45 am), the project took about 46 hours of elapsed time over three days. That clock includes breaks and waiting, and it covers the story, storyboard, ink and classic animation editions, 23 rendered stills, two animation tests, the platformer prototype, the PDF and this site.
+From the first sketchbook session (Dec 16, 2026, 1:01 pm Hawaii time) to the final published page (Dec 18, 2026, about 10:45 am), the project took about 46 hours of elapsed time over three days. That clock includes breaks and waiting, and it covers the story, storyboard, ink and classic animation editions, 23 rendered stills, two animation tests, the platformer prototype, the PDF and this site. Of that, about 3.5 hours were active working time, counted from the session logs with gaps over 10 minutes left out (so waiting on image and video generators, and time away, are not counted).
 
 ## Contents
 | Path | What it is |
