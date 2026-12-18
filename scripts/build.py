@@ -50,7 +50,7 @@ figure{{margin:0;background:#232120;border-radius:8px;overflow:hidden}}img{{widt
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}
 #player{{max-width:640px}}button{{font:inherit;padding:6px 18px}}</style></head><body>
 <h1>{e(D['title'])}</h1>
-<p>A looping wordless cartoon by {e(D['creator'])}. <a href="live-action/">Realistic cel edition</a> · <a href="play/">Play the one-room prototype</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
+<p>A looping wordless cartoon by {e(D['creator'])}. <a href="live-action/">Classic cel edition</a> · <a href="play/">Play the one-room prototype</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
 <h2>Animatic</h2><div id="player"><img id="f" src="{S[0]['art']}" alt=""><p id="c">{e(S[0]['action'])}</p><button id="b">Play</button></div>
 <h2>Storyboard</h2><div class="grid">{cards}</div>
 <script>const S={play};let i=0,t=null;const f=document.getElementById("f"),c=document.getElementById("c"),b=document.getElementById("b");
@@ -59,7 +59,7 @@ b.onclick=()=>{{if(t){{clearTimeout(t);t=null;b.textContent="Play"}}else{{b.text
 </body></html>""")
 print("built", len(S), "shots", D["format"]["total_s"], "s")
 
-# ---- realistic cel edition: same order and timing, its own look, wording and sound ----
+# ---- classic cel edition: same order and timing, its own look, wording and sound ----
 L = R/"live-action"
 LA = json.loads((L/"prompts.json").read_text())
 base = json.loads((R/"data/storyboard.json").read_text())["shots"]
@@ -76,16 +76,16 @@ for s in base:
     lines += [f"## {i} · {tc(s['start_s'])} · {s['duration_s']}s · keyframe is the {p['keyframe_role']} frame", "",
               f"Story: {p['action']}", f"Sound: {p['sound']}", "", f"Image prompt: {p['image_prompt']}", "", f"Motion prompt: {p['motion_prompt']}", ""]
 (L/"llms-full.txt").write_text(
-    f"Reference drawings are under {B}assets/original/ (use for character shapes; the look here is realistic cel animation).\n\n"
+    f"Reference drawings are under {B}assets/original/ (use for character shapes; the look here is classic cel animation).\n\n"
     + (L/"README.md").read_text() + "\n" + "\n".join(lines))
 (L/"index.html").write_text(f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Realistic cel edition · {e(D['title'])}</title>
+<title>Classic cel edition · {e(D['title'])}</title>
 <style>body{{font:15px/1.5 system-ui,sans-serif;background:#241d33;color:#eee;max-width:1100px;margin:auto;padding:24px}}a{{color:#e8c84a}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;align-items:start}}figure{{margin:0;background:#342a4a;border-radius:8px;overflow:hidden}}
 img,.none{{width:100%;aspect-ratio:4/3;object-fit:contain;background:#000}}.none{{display:flex;align-items:center;justify-content:center;color:#777}}
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}</style></head><body>
-<p><a href="../">&larr; Ink edition</a></p><h1>{e(D['title'])}: realistic cel edition</h1>
-<p>Realistic cel animation in a mysterious laboratory, where the trap is made of light. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="prompts.json">prompts.json</a></p>
+<p><a href="../">&larr; Ink edition</a></p><h1>{e(D['title'])}: classic cel edition</h1>
+<p>Classic cel animation in a mysterious laboratory, where the trap is made of light. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="prompts.json">prompts.json</a></p>
 <div class="grid">{cards}</div></body></html>""")
 print("built live-action")

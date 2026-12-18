@@ -8,7 +8,7 @@ A looping, wordless cartoon about a key, a banana and who ends up inside the Puz
 
 **[Play the one-room prototype](https://janussanders.github.io/joe-and-the-mischievous-monkey/play/)** (`play/index.html`)
 
-**[Realistic cel edition](https://janussanders.github.io/joe-and-the-mischievous-monkey/live-action/)**: the same story as a realistic cel-animation prompt deck, set in the lab ([details](live-action/README.md)).
+**[Classic cel edition](https://janussanders.github.io/joe-and-the-mischievous-monkey/live-action/)**: the same story as a classic cel-animation prompt deck, set in the lab ([details](live-action/README.md)).
 
 ## Give this to an AI agent
 > Read https://janussanders.github.io/joe-and-the-mischievous-monkey/llms-full.txt and the images it references, then render the cartoon as [your format].
