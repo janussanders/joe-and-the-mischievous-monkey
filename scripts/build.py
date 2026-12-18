@@ -45,8 +45,15 @@ def _cstill(i):
     k = _LA[i].get("reuse_keyframe_of", i)
     return next((f"live-action/keyframes/{k}.{x}" for x in ("png", "jpg") if (R/f"live-action/keyframes/{k}.{x}").exists()), None)
 _frames = [(s, _cstill(s["id"])) for s in S]
-FRAME_S = 2   # every animatic frame holds for 2 seconds
-play = json.dumps([[img, FRAME_S, f'{s["id"]} \u00b7 {_LA[s["id"]]["action"]}'] for s, img in _frames if img])
+FRAME_S = 1   # every animatic frame holds for 1 second
+import subprocess, shutil
+def _small(img):   # 640 px copies so the animatic loads fast from the server
+    sm = R/"live-action/keyframes/small"/pathlib.Path(img).name
+    if not sm.exists() and shutil.which("sips"):
+        sm.parent.mkdir(exist_ok=True)
+        subprocess.run(["sips","-Z","640","-s","formatOptions","70",str(R/img),"--out",str(sm)],capture_output=True)
+    return str(sm.relative_to(R)) if sm.exists() else img
+play = json.dumps([[_small(img), FRAME_S, f'{s["id"]} \u00b7 {_LA[s["id"]]["action"]}'] for s, img in _frames if img])
 classic = "".join(
     f'<figure id="c{s["id"]}"><img src="{img}" alt="{e(_LA[s["id"]]["action"])}" loading="lazy">'
     f'<figcaption><b>{s["id"]} \u00b7 {tc(s["start_s"])} \u00b7 {s["duration_s"]}s</b><p>{e(_LA[s["id"]]["action"])}</p><i>{e(_LA[s["id"]]["sound"])}</i></figcaption></figure>'
@@ -70,20 +77,23 @@ media=_media()
 a{{color:#e8c84a}}.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}}
 figure{{margin:0;background:#232120;border-radius:8px;overflow:hidden}}img{{width:100%;aspect-ratio:4/3;object-fit:contain;background:#000}}
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}
-#player{{max-width:640px}}video{{width:100%;aspect-ratio:4/3;background:#000;display:block}}.vids{{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}}button{{font:inherit;padding:6px 18px}}</style></head><body>
+#player{{max-width:640px}}video{{width:100%;aspect-ratio:4/3;background:#000;display:block}}.vids{{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}}button{{font:inherit;padding:6px 18px}}nav{{position:sticky;top:0;z-index:10;background:#161514ee;backdrop-filter:blur(6px);margin:-24px -24px 16px;padding:12px 24px;border-bottom:1px solid #333}}#c{{min-height:4.5em}}#n{{display:inline-block;min-width:5em}}html{{scroll-padding-top:60px}}</style></head><body>
+<nav><a href="live-action/">Classic animation edition</a> · <a href="play/">Play the one-room prototype</a> · <a href="live-action/joe-storyboard.pdf" download>Download the printable storyboard (PDF)</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></nav>
 <h1>{e(D['title'])}</h1>
-<p>A wordless cartoon by {e(D['creator'])}. <a href="live-action/">Classic animation edition</a> · <a href="play/">Play the one-room prototype</a> · <a href="live-action/joe-storyboard.pdf" download>Download the printable storyboard (PDF)</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
+<p>A wordless cartoon by {e(D['creator'])}.</p>
 <p><b>A funny take on evolution:</b> the monkey eats the banana and gets smart like Joe; Joe eats it and goes fuzzy like the monkey, then it loops, so each becomes the other forever. Silly, not scientific, and nobody is hurt.</p>
 {media}
-<h2>Animatic</h2><p>Every frame holds for {FRAME_S} seconds, in story order, then it loops.</p>
-<div id="player"><img id="f" src="{_frames[0][1]}" alt=""><p id="c">{e(_LA[S[0]["id"]]["action"])}</p><p><button id="b">Play</button> <button id="pv">&larr;</button> <button id="nx">&rarr;</button> <span id="n"></span></p></div>
+<h2>Animatic</h2><p>Every frame holds for {FRAME_S} second, in story order, then it loops.</p>
+<div id="player"><img id="f" src="{_small(_frames[0][1])}" alt="" fetchpriority="high"><p><button id="b">Play</button> <button id="pv">&larr;</button> <button id="nx">&rarr;</button> <span id="n"></span></p><p id="c">{e(_LA[S[0]["id"]]["action"])}</p></div>
 <h2>Storyboard</h2><div class="grid">{cards}</div>
 <h2>Classic animation storyboard</h2><p>The same story in the classic animation look. <a href="live-action/joe-storyboard.pdf" download>Download the printable PDF</a> · <a href="live-action/">full page with prompts</a></p><div class="grid">{classic}</div>
-<script>const S={play};let i=0,t=null;const f=document.getElementById("f"),c=document.getElementById("c"),b=document.getElementById("b"),n=document.getElementById("n");
+<script>const S={play};let i=0,raf=0,t0=0;const f=document.getElementById("f"),c=document.getElementById("c"),b=document.getElementById("b"),n=document.getElementById("n");
+const imgs=S.map(s=>{{const m=new Image();m.src=s[0];return m}});
 function show(){{f.src=S[i][0];c.textContent=S[i][2];n.textContent=(i+1)+" / "+S.length}}
-function stop(){{clearInterval(t);t=null;b.textContent="Play"}}
+function stop(){{cancelAnimationFrame(raf);raf=0;b.textContent="Play"}}
 function go(d){{i=(i+d+S.length)%S.length;show()}}
-b.onclick=()=>{{if(t){{stop()}}else{{b.textContent="Pause";t=setInterval(()=>go(1),S[0][1]*1000)}}}};
+function tick(now){{if(now-t0>=S[i][1]*1000){{t0+=S[i][1]*1000;go(1);if(now-t0>S[i][1]*1000)t0=now}}raf=requestAnimationFrame(tick)}}
+b.onclick=()=>{{if(raf)stop();else{{b.textContent="Pause";t0=performance.now();raf=requestAnimationFrame(tick)}}}};
 document.getElementById("nx").onclick=()=>{{stop();go(1)}};document.getElementById("pv").onclick=()=>{{stop();go(-1)}};show();</script>
 </body></html>""")
 print("built", len(S), "shots", D["format"]["total_s"], "s")
