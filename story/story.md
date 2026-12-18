@@ -5,6 +5,9 @@
 ## Synopsis
 A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the cage. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his. Meanwhile the monkey, half Joe by now, walks away down the hall.
 
+## Tone
+Fantasy, humor and ease, meant to free the mind in a playful way. This is a game of keep-away between two friends, not captivity: no one suffers, is scared or is shut in for real. Applies to every edition.
+
 ## The loop of evolution
 | State | Mind | Arm |
 |---|---|---|

@@ -50,7 +50,7 @@ figure{{margin:0;background:#232120;border-radius:8px;overflow:hidden}}img{{widt
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}
 #player{{max-width:640px}}button{{font:inherit;padding:6px 18px}}</style></head><body>
 <h1>{e(D['title'])}</h1>
-<p>A looping wordless cartoon by {e(D['creator'])}. <a href="live-action/">Live-action edition</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
+<p>A looping wordless cartoon by {e(D['creator'])}. <a href="live-action/">Storybook fantasy edition</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
 <h2>Animatic</h2><div id="player"><img id="f" src="{S[0]['art']}" alt=""><p id="c">{e(S[0]['action'])}</p><button id="b">Play</button></div>
 <h2>Storyboard</h2><div class="grid">{cards}</div>
 <script>const S={play};let i=0,t=null;const f=document.getElementById("f"),c=document.getElementById("c"),b=document.getElementById("b");
@@ -59,7 +59,7 @@ b.onclick=()=>{{if(t){{clearTimeout(t);t=null;b.textContent="Play"}}else{{b.text
 </body></html>""")
 print("built", len(S), "shots", D["format"]["total_s"], "s")
 
-# ---- live-action edition: same story and timing, different look ----
+# ---- storybook fantasy edition: same order and timing, its own look, wording and sound ----
 L = R/"live-action"
 LA = json.loads((L/"prompts.json").read_text())
 base = json.loads((R/"data/storyboard.json").read_text())["shots"]
@@ -69,23 +69,23 @@ def still(i):
 cards, lines = "", []
 for s in base:
     i = s["id"]; p = LA["shots"][i]; k = still(i)
-    pic = f'<img src="{k}" alt="{e(s["action"])}" loading="lazy">' if k else '<div class="none">Not rendered yet</div>'
+    pic = f'<img src="{k}" alt="{e(p["action"])}" loading="lazy">' if k else '<div class="none">Not rendered yet</div>'
     cards += (f'<figure id="{i}">{pic}<figcaption><b>{i} · {tc(s["start_s"])} · {s["duration_s"]}s · {p["keyframe_role"]} frame</b>'
-              f'<p>{e(s["action"])}</p><i>{e(s["sound"])}</i><details><summary>Image prompt</summary><p>{e(p["image_prompt"])}</p></details>'
+              f'<p>{e(p["action"])}</p><i>{e(p["sound"])}</i><details><summary>Image prompt</summary><p>{e(p["image_prompt"])}</p></details>'
               f'<details><summary>Motion prompt</summary><p>{e(p["motion_prompt"])}</p></details></figcaption></figure>')
     lines += [f"## {i} · {tc(s['start_s'])} · {s['duration_s']}s · keyframe is the {p['keyframe_role']} frame", "",
-              f"Story: {s['action']}", f"Sound: {s['sound']}", "", f"Image prompt: {p['image_prompt']}", "", f"Motion prompt: {p['motion_prompt']}", ""]
+              f"Story: {p['action']}", f"Sound: {p['sound']}", "", f"Image prompt: {p['image_prompt']}", "", f"Motion prompt: {p['motion_prompt']}", ""]
 (L/"llms-full.txt").write_text(
-    f"Reference drawings are under {B}assets/original/ (character shapes only; the look here is photographic).\n\n"
+    f"Reference drawings are under {B}assets/original/ (use for character shapes; the look here is storybook fantasy).\n\n"
     + (L/"README.md").read_text() + "\n" + "\n".join(lines))
 (L/"index.html").write_text(f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Live-action edition · {e(D['title'])}</title>
-<style>body{{font:15px/1.5 system-ui,sans-serif;background:#0f0f10;color:#eee;max-width:1100px;margin:auto;padding:24px}}a{{color:#e8c84a}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;align-items:start}}figure{{margin:0;background:#1d1d1f;border-radius:8px;overflow:hidden}}
+<title>Storybook fantasy edition · {e(D['title'])}</title>
+<style>body{{font:15px/1.5 system-ui,sans-serif;background:#241d33;color:#eee;max-width:1100px;margin:auto;padding:24px}}a{{color:#e8c84a}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;align-items:start}}figure{{margin:0;background:#342a4a;border-radius:8px;overflow:hidden}}
 img,.none{{width:100%;aspect-ratio:4/3;object-fit:contain;background:#000}}.none{{display:flex;align-items:center;justify-content:center;color:#777}}
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}</style></head><body>
-<p><a href="../">&larr; Ink edition</a></p><h1>{e(D['title'])}: live-action edition</h1>
-<p>35mm, desaturated, with yellow as the only color. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="prompts.json">prompts.json</a></p>
+<p><a href="../">&larr; Ink edition</a></p><h1>{e(D['title'])}: storybook fantasy edition</h1>
+<p>A playful puppet-and-miniature world where the only trap is a game. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="prompts.json">prompts.json</a></p>
 <div class="grid">{cards}</div></body></html>""")
 print("built live-action")

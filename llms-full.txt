@@ -17,7 +17,7 @@ One-file version for a model context: `llms-full.txt`. It has all the text above
 - Files in `assets/original/` are the artist's drawings. They define the look. Do not overwrite them.
 - Files in `assets/rough/` are machine-assembled rough boards: the artist's linework (`assets/cutouts/`) plus drawn additions. Use them for composition and continuity; the originals win on style. (`hand-and-peel.jpg` is an original drawing with a peel added.) Regenerate with `python3 scripts/draw.py` (macOS and Google Chrome).
 - Rendered keyframes go in `assets/keyframes/SHxx.png`; see `story/rendering.md`.
-- `live-action/` is a separate photorealistic edition. The rules about ink style do not apply there; story, timing and sound still do.
+- `live-action/` is a separate storybook fantasy edition. Keep every edition playful: no suffering or captivity (see `story/story.md`). The rules about ink style do not apply there; story, timing and sound still do.
 - No dialogue. Sound and picture carry the story.
 - SH23 must match SH01 exactly so the video loops.
 - Do not reveal that Joe is inside the cage before SH18.
@@ -31,6 +31,9 @@ One-file version for a model context: `llms-full.txt`. It has all the text above
 
 ## Synopsis
 A hairy hand reaches for a key. Earlier, Joe leaves his MASTER KEY and an experimental banana within the monkey's reach. The monkey eats the banana and gains Joe's mind, then uses its long arm to take the key. Joe recovers the key but forgets it in his lab coat. The monkey puts the coat on, studies Joe, and baits him with a half-eaten banana into a room that turns out to be the cage. It offers a fake surrender: Joe accepts a bundle and gets a banana wearing the key's tag. It leaves the real key just out of reach. Only a monkey's arm can get it, so Joe eats the banana. The hand from the first shot was his. Meanwhile the monkey, half Joe by now, walks away down the hall.
+
+## Tone
+Fantasy, humor and ease, meant to free the mind in a playful way. This is a game of keep-away between two friends, not captivity: no one suffers, is scared or is shut in for real. Applies to every edition.
 
 ## The loop of evolution
 | State | Mind | Arm |

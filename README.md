@@ -6,7 +6,7 @@ A looping, wordless cartoon about a key, a banana and who is really in the cage.
 
 ![Meet Joe](assets/original/joe.jpg)
 
-**[Live-action edition](https://janussanders.github.io/joe-and-the-mischievous-monkey/live-action/)**: the same story as a photorealistic prompt deck ([details](live-action/README.md)).
+**[Storybook fantasy edition](https://janussanders.github.io/joe-and-the-mischievous-monkey/live-action/)**: the same story as a playful puppet-world prompt deck ([details](live-action/README.md)).
 
 ## Give this to an AI agent
 > Read https://janussanders.github.io/joe-and-the-mischievous-monkey/llms-full.txt and the images it references, then render the cartoon as [your format].
