@@ -1,0 +1,21 @@
+{
+ "name": "Joe cel",
+ "version": 1,
+ "reference_image": "keyframes/SH18.jpg",
+ "medium": "Classic 2D hand-painted cel animation, expressive Disney/Bluth-inspired character animation",
+ "line": "clean dark ink outlines of even weight",
+ "shading": "flat cel shading with crisp shadow shapes, no gradients on characters",
+ "background": "detailed painted vintage laboratory in moody deep teal and slate blue, pipes, glassware, round porthole doors",
+ "light": "warm golden-amber lamplight beams that fall in vertical stripes (the Light Lock)",
+ "palette": {"teal": "#1f4a52", "slate": "#2f4a5e", "amber": "#e8b24a", "cream": "#f1e3bd", "ink": "#16110f", "monkey_brown": "#8a5a35", "banana": "#f3d53a"},
+ "mood": "playful mystery, curious and magical, never frightening; nobody is caged or suffering",
+ "aspect": "4:3",
+ "negative": "no photorealism, no 3D render, no text other than the MASTER KEY tag, no dialogue bubbles, no bars or cages, no gore, no watermark",
+ "characters": {
+  "joe": "Joe, the young inventor from the reference image: messy dark brown hair with one forehead curl, large expressive eyes, angular ears with subtle X freckles, cream striped collared button-up shirt, brown trousers, round leather shoes",
+  "monkey": "the small expressive brown-furred monkey from the reference image: round ears with subtle X freckles, large expressive eyes, mischievous grin",
+  "key": "an ornate brass skeleton key with a paper string tag reading MASTER KEY",
+  "coat": "Joe's white lab coat",
+  "glasses": "round black-rimmed glasses"
+ }
+}
