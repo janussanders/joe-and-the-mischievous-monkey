@@ -7,7 +7,7 @@
   "fps": 24,
   "dialogue": "none",
   "loop": true,
-  "loop_rule": "SH23 is visually identical to SH01"
+  "loop_rule": "SH23 is visually identical to SH01. The film opens on SH02 (Joe with the key and glowing banana) and loops from SH23 back to SH02."
  },
  "style": "Hand-drawn black ink with hatching on cream graph paper. Banana yellow is the only accent color.",
  "characters": {
@@ -25,9 +25,43 @@
  },
  "shots": [
   {
-   "id": "SH01",
-   "act": "Cold open",
+   "id": "SH02",
+   "act": "Setup",
    "start_s": 0,
+   "duration_s": 6,
+   "framing": "Full shot",
+   "camera": "Slow push in",
+   "action": "Meet Joe: inventor, lab coat, very pleased. He polishes the MASTER KEY. On his bench, his experiment: a banana.",
+   "sound": "Cheerful whistling",
+   "subtext": "Joe's X-marked ears match the monkey's.",
+   "art": "assets/original/joe.jpg",
+   "art_status": "artist original",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow push in. Joe polishes a long key on his lab coat, rocks on his heels, looks pleased, whistles. A banana rests on a bench beside him."
+  },
+  {
+   "id": "SH03",
+   "act": "Setup",
+   "start_s": 6,
+   "duration_s": 5,
+   "framing": "Insert, high angle",
+   "camera": "Locked",
+   "action": "Joe sets the key and the glowing banana down on the table at the edge of the lamplight, forgetting both.",
+   "sound": "Clink. Footsteps fade.",
+   "subtext": "",
+   "art": "assets/rough/key-alone.jpg",
+   "art_status": "rough board built from the artist's linework",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, high angle. The key settles on the floor and the tag flutters to rest. Joe's shadow slides out of frame.",
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a tiled floor just outside the curly gazebo lattice. A long skeleton key with a string tag reading MASTER KEY lies beside a yellow banana.",
+   "references": [
+    "assets/original/key.jpg"
+   ]
+  },
+  {
+   "id": "SH01",
+   "act": "The key",
+   "start_s": 11,
    "duration_s": 5,
    "framing": "Extreme close-up through lattice",
    "camera": "Locked",
@@ -45,43 +79,29 @@
    "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The hairy arm strains forward through the lattice, fingers trembling, stopping just short of the key. The tag swings once. The old peel does not move."
   },
   {
-   "id": "SH02",
-   "act": "Setup",
-   "start_s": 5,
-   "duration_s": 6,
-   "framing": "Full shot",
-   "camera": "Slow push in",
-   "action": "Meet Joe: inventor, lab coat, very pleased. He polishes the MASTER KEY. On his bench, his experiment: a banana.",
-   "sound": "Cheerful whistling",
-   "subtext": "Joe's X-marked ears match the monkey's.",
-   "art": "assets/original/joe.jpg",
-   "art_status": "artist original",
-   "keyframe_role": "start",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow push in. Joe polishes a long key on his lab coat, rocks on his heels, looks pleased, whistles. A banana rests on a bench beside him."
-  },
-  {
-   "id": "SH03",
-   "act": "Setup",
-   "start_s": 11,
-   "duration_s": 5,
-   "framing": "Insert, high angle",
-   "camera": "Locked",
-   "action": "Joe sets the key down, forgetting it, and leaves the banana behind.",
-   "sound": "Clink. Footsteps fade.",
-   "subtext": "",
-   "art": "assets/rough/key-alone.jpg",
-   "art_status": "rough board built from the artist's linework",
-   "keyframe_role": "start",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked, high angle. The key settles on the floor and the tag flutters to rest. Joe's shadow slides out of frame.",
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. High-angle insert of a tiled floor just outside the curly gazebo lattice. A long skeleton key with a string tag reading MASTER KEY lies beside a yellow banana.",
+   "id": "SH06",
+   "act": "Escape",
+   "start_s": 16,
+   "duration_s": 7,
+   "framing": "Extreme close-up through lattice",
+   "camera": "Same setup as shot 01",
+   "action": "The long arm slides between the lattice and takes the key.",
+   "sound": "Creeeak... ting!",
+   "subtext": "Only a monkey's arm fits.",
+   "art": "assets/rough/hand-and-peel.jpg",
+   "art_status": "artist original with rough overlay",
    "references": [
+    "assets/original/reach.jpg",
     "assets/original/key.jpg"
-   ]
+   ],
+   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through curly gazebo lattice, same setup as the opening. A hairy monkey arm reaches across a tiled floor and closes its fingers around a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
+   "keyframe_role": "start",
+   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The long arm slides further between the lattice, fingers close around the key and drag it back out of frame. The tag trails behind."
   },
   {
    "id": "SH04",
    "act": "The banana",
-   "start_s": 16,
+   "start_s": 23,
    "duration_s": 8,
    "framing": "Medium",
    "camera": "Locked, slight shake on the change",
@@ -100,7 +120,7 @@
   {
    "id": "SH05",
    "act": "The banana",
-   "start_s": 24,
+   "start_s": 31,
    "duration_s": 4,
    "framing": "Close-up",
    "camera": "Slow push in",
@@ -111,26 +131,6 @@
    "art_status": "artist original",
    "keyframe_role": "start",
    "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Slow push in. The monkey's eyes move left to right as if reading. Its stitched lips silently shape two words. One slow blink."
-  },
-  {
-   "id": "SH06",
-   "act": "Escape",
-   "start_s": 28,
-   "duration_s": 7,
-   "framing": "Extreme close-up through lattice",
-   "camera": "Same setup as shot 01",
-   "action": "The long arm slides between the lattice and takes the key.",
-   "sound": "Creeeak... ting!",
-   "subtext": "Only a monkey's arm fits.",
-   "art": "assets/rough/hand-and-peel.jpg",
-   "art_status": "artist original with rough overlay",
-   "references": [
-    "assets/original/reach.jpg",
-    "assets/original/key.jpg"
-   ],
-   "image_prompt": "Hand-drawn black ink cartoon, confident uneven outlines, diagonal hatching for shadows and fur, cream graph paper background, no gradients, banana yellow as the only accent color, 4:3. Extreme close-up through curly gazebo lattice, same setup as the opening. A hairy monkey arm reaches across a tiled floor and closes its fingers around a long skeleton key with a string tag reading MASTER KEY. Beside it lies an old, blackened banana peel.",
-   "keyframe_role": "start",
-   "motion_prompt": "Animate this hand-drawn ink drawing as 2D cel animation on twos. Keep the exact linework, hatching, paper grid and character design. Flat, no 3D, no photorealism, no new colors, no new objects, no added text. Camera locked. The long arm slides further between the lattice, fingers close around the key and drag it back out of frame. The tag trails behind."
   },
   {
    "id": "SH07",
@@ -380,7 +380,7 @@
    "duration_s": 7,
    "framing": "Medium",
    "camera": "Slow push in",
-   "action": "Joe's arm is too short and too thick. He looks at the key, his arm, the banana.",
+   "action": "Joe looks at the key outside the stripes, then lifts the banana to take a bite.",
    "sound": "Silence, one drip",
    "subtext": "Only a monkey's arm fits.",
    "art": "assets/rough/dilemma.jpg",
