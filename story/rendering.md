@@ -21,7 +21,7 @@ Shots without a prompt (SH02, 03, 05, 07 to 10) use the artist's drawing as the 
 Every shot has a `motion_prompt` and a `keyframe_role` in `data/storyboard.json`.
 
 - **start:** give the keyframe as the first frame. **end:** give it as the last frame (SH18 pull-back, SH23 loop).
-- SH23 ends on the SH01 keyframe and SH01 starts on it, so the loop has no seam.
+- SH23 ends on the SH01 keyframe. The film opens on SH02 and SH01 is the third shot, so SH23 echoes it and then loops back to SH02.
 - Video tools often offer only set clip lengths. Generate at least `duration_s`, then trim.
 - Before animating the artist's drawings (SH02, 03, 05, 07 to 10), make a clean copy without handwritten captions, initials or tape.
 - Add sound in the edit from the `sound` field; do not ask the video model for it.

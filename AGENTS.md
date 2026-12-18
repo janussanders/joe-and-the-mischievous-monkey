@@ -17,6 +17,6 @@ One-file version for a model context: `llms-full.txt`. It has all the text above
 - `live-action/` is a separate classic cel-animation edition, set in a lab with a trap made of light (see `live-action/README.md`, which overrides the gazebo there). Keep every edition playful: no suffering or captivity (see `story/story.md`). The rules about ink style do not apply there; story, timing and sound still do.
 - `play/index.html` is a one-room platformer prototype built from the ink cutouts. Run it from a local server at the repo root.
 - No dialogue. Sound and picture carry the story.
-- SH23 must match SH01 exactly so the video loops.
+- The film opens on SH02 and loops from SH23 back to it. SH23 must match SH01 exactly (the hand echo).
 - Do not reveal that Joe is inside the gazebo before SH18.
 - After editing `data/storyboard.json`, run `python3 scripts/build.py`. Do not hand-edit `index.html`, `STORYBOARD.md` or `llms-full.txt`.
