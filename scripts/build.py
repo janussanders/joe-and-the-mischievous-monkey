@@ -40,15 +40,25 @@ cards = "".join(
        + ", ".join(f'<a href="{r}">{r.split("/")[-1]}</a>' for r in s["references"]) + '</p></details>' if "image_prompt" in s else "")
     + f'<details><summary>Motion prompt</summary><p>Keyframe is the {s["keyframe_role"]} frame. Cut to {s["duration_s"]}s.</p><p>{e(s["motion_prompt"])}</p></details>'
     + '</figcaption></figure>' for s in S)
-play = json.dumps([[s["art"], s["duration_s"], s["action"]] for s in S])
+_LA = json.loads((R/"live-action/prompts.json").read_text())["shots"]
+def _cstill(i):
+    k = _LA[i].get("reuse_keyframe_of", i)
+    return next((f"live-action/keyframes/{k}.{x}" for x in ("png", "jpg") if (R/f"live-action/keyframes/{k}.{x}").exists()), None)
+_frames = [(s, _cstill(s["id"])) for s in S]
+FRAME_S = 2   # every animatic frame holds for 2 seconds
+play = json.dumps([[img, FRAME_S, f'{s["id"]} \u00b7 {_LA[s["id"]]["action"]}'] for s, img in _frames if img])
+classic = "".join(
+    f'<figure id="c{s["id"]}"><img src="{img}" alt="{e(_LA[s["id"]]["action"])}" loading="lazy">'
+    f'<figcaption><b>{s["id"]} \u00b7 {tc(s["start_s"])} \u00b7 {s["duration_s"]}s</b><p>{e(_LA[s["id"]]["action"])}</p><i>{e(_LA[s["id"]]["sound"])}</i></figcaption></figure>'
+    for s, img in _frames if img)
 def _media():
-    vids=[("SH05","The monkey","Cel animation test: the SH05 still, animated by Higgsfield (Kling 4.5 Preview)."),
-          ("SH18","Joe","Cel animation test: the SH18 still, animated by Higgsfield (Kling 4.5 Preview).")]
+    vids=[("SH05","The monkey","Animation test: the SH05 still, animated by Higgsfield (Kling 4.5 Preview)."),
+          ("SH18","Joe","Animation test: the SH18 still, animated by Higgsfield (Kling 4.5 Preview).")]
     out=""
     for k,name,cap in vids:
         if (R/f"live-action/videos/{k}.mp4").exists():
             out+=f'<figure><video controls muted loop playsinline preload="metadata" poster="live-action/keyframes/{k}.jpg" src="live-action/videos/{k}.mp4"></video><figcaption><b>{name}</b> ({k})<p>{cap}</p></figcaption></figure>'
-    h="<h2>Cel animation tests</h2><p>Two stills from the classic cel edition, brought to life. The monkey first, then Joe.</p><div class=\"grid vids\">"+out+"</div>" if out else ""
+    h="<h2>Classic animation tests</h2><p>Two stills from the classic animation edition, brought to life. The monkey first, then Joe.</p><div class=\"grid vids\">"+out+"</div>" if out else ""
     art=sorted((R/"assets/original").glob("*.jpg"))
     h+="<h2>The original drawings</h2><p>Janus Hughes\u2019s sketchbook drawings that started it all.</p><div class=\"grid\">"+"".join(f'<figure><img src="assets/original/{f.name}" alt="{f.stem}" loading="lazy"><figcaption>{f.stem.replace("-"," ")}</figcaption></figure>' for f in art)+"</div>"
     return h
@@ -62,14 +72,19 @@ figure{{margin:0;background:#232120;border-radius:8px;overflow:hidden}}img{{widt
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}
 #player{{max-width:640px}}video{{width:100%;aspect-ratio:4/3;background:#000;display:block}}.vids{{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}}button{{font:inherit;padding:6px 18px}}</style></head><body>
 <h1>{e(D['title'])}</h1>
-<p>A looping wordless cartoon by {e(D['creator'])}. <a href="live-action/">Classic cel edition</a> · <a href="play/">Play the one-room prototype</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
+<p>A wordless cartoon by {e(D['creator'])}. <a href="live-action/">Classic animation edition</a> · <a href="play/">Play the one-room prototype</a> · <a href="live-action/joe-storyboard.pdf" download>Download the printable storyboard (PDF)</a>. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="data/storyboard.json">storyboard.json</a></p>
 <p><b>A funny take on evolution:</b> the monkey eats the banana and gets smart like Joe; Joe eats it and goes fuzzy like the monkey, then it loops, so each becomes the other forever. Silly, not scientific, and nobody is hurt.</p>
 {media}
-<h2>Animatic</h2><div id="player"><img id="f" src="{S[0]['art']}" alt=""><p id="c">{e(S[0]['action'])}</p><button id="b">Play</button></div>
+<h2>Animatic</h2><p>Every frame holds for {FRAME_S} seconds, in story order, then it loops.</p>
+<div id="player"><img id="f" src="{_frames[0][1]}" alt=""><p id="c">{e(_LA[S[0]["id"]]["action"])}</p><p><button id="b">Play</button> <button id="pv">&larr;</button> <button id="nx">&rarr;</button> <span id="n"></span></p></div>
 <h2>Storyboard</h2><div class="grid">{cards}</div>
-<script>const S={play};let i=0,t=null;const f=document.getElementById("f"),c=document.getElementById("c"),b=document.getElementById("b");
-function show(){{f.src=S[i][0];c.textContent=S[i][2];t=setTimeout(()=>{{i=(i+1)%S.length;show()}},S[i][1]*1000)}}
-b.onclick=()=>{{if(t){{clearTimeout(t);t=null;b.textContent="Play"}}else{{b.textContent="Pause";show()}}}};</script>
+<h2>Classic animation storyboard</h2><p>The same story in the classic animation look. <a href="live-action/joe-storyboard.pdf" download>Download the printable PDF</a> · <a href="live-action/">full page with prompts</a></p><div class="grid">{classic}</div>
+<script>const S={play};let i=0,t=null;const f=document.getElementById("f"),c=document.getElementById("c"),b=document.getElementById("b"),n=document.getElementById("n");
+function show(){{f.src=S[i][0];c.textContent=S[i][2];n.textContent=(i+1)+" / "+S.length}}
+function stop(){{clearInterval(t);t=null;b.textContent="Play"}}
+function go(d){{i=(i+d+S.length)%S.length;show()}}
+b.onclick=()=>{{if(t){{stop()}}else{{b.textContent="Pause";t=setInterval(()=>go(1),S[0][1]*1000)}}}};
+document.getElementById("nx").onclick=()=>{{stop();go(1)}};document.getElementById("pv").onclick=()=>{{stop();go(-1)}};show();</script>
 </body></html>""")
 print("built", len(S), "shots", D["format"]["total_s"], "s")
 
@@ -94,12 +109,12 @@ for s in base:
     + (L/"README.md").read_text() + "\n" + "\n".join(lines))
 (L/"index.html").write_text(f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Classic cel edition · {e(D['title'])}</title>
+<title>Classic animation edition · {e(D['title'])}</title>
 <style>body{{font:15px/1.5 system-ui,sans-serif;background:#241d33;color:#eee;max-width:1100px;margin:auto;padding:24px}}a{{color:#e8c84a}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;align-items:start}}figure{{margin:0;background:#342a4a;border-radius:8px;overflow:hidden}}
 img,.none{{width:100%;aspect-ratio:4/3;object-fit:contain;background:#000}}.none{{display:flex;align-items:center;justify-content:center;color:#777}}
 figcaption{{padding:10px 12px}}figcaption p{{margin:4px 0}}i{{color:#aaa}}</style></head><body>
-<p><a href="../">&larr; Ink edition</a></p><h1>{e(D['title'])}: classic cel edition</h1>
-<p>Classic cel animation in a mysterious laboratory, where the trap is made of light. <b>A funny take on evolution:</b> the monkey eats the banana and gets smart like Joe; Joe eats it and goes fuzzy like the monkey, then it loops, so each becomes the other forever. Silly, not scientific, and nobody is hurt. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="prompts.json">prompts.json</a></p>
+<p><a href="../">&larr; Ink edition</a></p><h1>{e(D['title'])}: classic animation edition</h1>
+<p>Classic hand-painted animation in a mysterious laboratory, where the trap is made of light. <b>A funny take on evolution:</b> the monkey eats the banana and gets smart like Joe; Joe eats it and goes fuzzy like the monkey, then it loops, so each becomes the other forever. Silly, not scientific, and nobody is hurt. For AI agents: <a href="llms-full.txt">llms-full.txt</a> · <a href="prompts.json">prompts.json</a></p>
 <div class="grid">{cards}</div></body></html>""")
 print("built live-action")
